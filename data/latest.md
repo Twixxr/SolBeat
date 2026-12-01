@@ -1,10 +1,10 @@
 # Solana Ecosystem Report — SolBeat
 
-_Generated: 2026-11-30T12:02:01.449382+00:00 (UTC)_
+_Generated: 2026-12-01T01:42:25.543711+00:00 (UTC)_
 
 ## Current Solana Outlook
 
-**Constructive** — Solana's current outlook is constructive. Positive signals: the network is operational; recent slot times remain healthy. No major network-health warning is present in the latest automated snapshot.
+**Constructive** — Solana's current outlook is constructive. Positive signals: the network is operational; recent slot times remain healthy; SOL is up 3.7% over 7d. No major network-health warning is present in the latest automated snapshot.
 
 ## Alerts
 
@@ -15,23 +15,23 @@ _Generated: 2026-11-30T12:02:01.449382+00:00 (UTC)_
 | Metric | Value |
 |---|---|
 | RPC health | ok |
-| Current slot | 475,754,640 |
-| Block height | 453,766,834 |
+| Current slot | 475,984,465 |
+| Block height | 453,996,461 |
 | Epoch | 1101 |
-| Epoch progress | 28.39% |
-| Current TPS | 1,847.98 |
-| Avg TPS | 1,383.10 |
-| Max / Min TPS | 1,959.58 / 874.25 |
-| Avg slot time | 214.1 ms |
+| Epoch progress | 81.59% |
+| Current TPS | 1,945.10 |
+| Avg TPS | 1,839.77 |
+| Max / Min TPS | 2,658.98 / 1,381.77 |
+| Avg slot time | 214.2 ms |
 
 ## Validator Status
 
 | Metric | Value |
 |---|---|
-| Active validators | 651 |
-| Delinquent validators | 22 |
-| Delinquent (% of active stake) | 0.07% |
-| Total active stake | 424,278,809 SOL |
+| Active validators | 650 |
+| Delinquent validators | 23 |
+| Delinquent (% of active stake) | 0.10% |
+| Total active stake | 424,156,787 SOL |
 | Validators controlling 33% of stake | 17 |
 
 ## Network Activity
@@ -45,24 +45,24 @@ _Generated: 2026-11-30T12:02:01.449382+00:00 (UTC)_
 
 ## SOL Supply
 
-- Total: 638,468,117 SOL
-- Circulating: 592,540,584 SOL
-- Non-circulating: 45,927,532 SOL
+- Total: 638,467,821 SOL
+- Circulating: 592,540,286 SOL
+- Non-circulating: 45,927,535 SOL
 
 ## Economic Indicators
 
 | Metric | Value |
 |---|---|
-| SOL price | $71 |
-| SOL 24h change | +0.86% |
-| SOL 24h volume | $2,125,575,108 |
-| SOL market cap | $42,072,290,421 |
-| Solana chain TVL | $4,599,707,276 |
-| TVL change (24h) | +1.20% |
-| TVL change (7d) | -0.38% |
-| Stablecoin supply on Solana | $12,571,913,932 |
-| DEX volume (24h) | $892,129,517 |
-| Chain revenue / REV proxy (24h) | $2,009,699 |
+| SOL price | $72 |
+| SOL 24h change | +1.77% |
+| SOL 24h volume | $2,257,623,065 |
+| SOL market cap | $42,768,774,572 |
+| Solana chain TVL | $4,624,165,590 |
+| TVL change (24h) | +0.02% |
+| TVL change (7d) | -0.23% |
+| Stablecoin supply on Solana | $12,614,334,624 |
+| DEX volume (24h) | $1,108,154,760 |
+| Chain revenue / REV proxy (24h) | $2,382,932 |
 
 ## Ecosystem & Community Watchlist
 
