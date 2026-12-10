@@ -1,44 +1,44 @@
 {
   "report": {
     "meta": {
-      "generated_at_utc": "2026-12-09T21:49:13.276768+00:00",
-      "generated_at_unix": 1796852953,
+      "generated_at_utc": "2026-12-10T09:59:44.280262+00:00",
+      "generated_at_unix": 1796896784,
       "generator": "SolBeat",
       "version": "1.1"
     },
     "network_performance": {
       "health": "ok",
-      "current_slot": 479553674,
-      "block_time_unix": 1796852956,
+      "current_slot": 479757963,
+      "block_time_unix": 1796896788,
       "epoch": 1110,
-      "slot_index": 33676,
+      "slot_index": 237965,
       "slots_in_epoch": 432000,
-      "epoch_progress_pct": 7.8,
-      "block_height": 457561714,
-      "current_tps": 2829.6,
-      "avg_tps": 2581.92,
-      "max_tps": 4851.58,
-      "min_tps": 1508.12,
+      "epoch_progress_pct": 55.08,
+      "block_height": 457765890,
+      "current_tps": 891.52,
+      "avg_tps": 1206.21,
+      "max_tps": 1673.67,
+      "min_tps": 891.52,
       "samples_used": 30,
-      "avg_slot_time_ms": 214.5,
-      "collected_at_unix": 1796852957
+      "avg_slot_time_ms": 214.7,
+      "collected_at_unix": 1796896789
     },
     "validators": {
-      "active_count": 635,
-      "delinquent_count": 40,
+      "active_count": 636,
+      "delinquent_count": 39,
       "total_validator_count": 675,
-      "delinquent_pct_of_validators": 5.93,
-      "total_active_stake_sol": 413145593.53,
-      "total_delinquent_stake_sol": 560498.6,
-      "delinquent_stake_pct": 0.135,
+      "delinquent_pct_of_validators": 5.78,
+      "total_active_stake_sol": 413486594.95,
+      "total_delinquent_stake_sol": 219497.18,
+      "delinquent_stake_pct": 0.053,
       "top_validators": [
         {
           "vote_pubkey": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
           "node_pubkey": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
           "activated_stake_sol": 16329807.64,
           "commission_pct": 0,
-          "last_vote": 479553666,
-          "root_slot": 479553666,
+          "last_vote": 479757954,
+          "root_slot": 479757954,
           "name": "Helius",
           "website": "https://helius.dev"
         },
@@ -47,8 +47,8 @@
           "node_pubkey": "Fd7btgySsrjuo25CJCj7oE7VPMyezDhnx7pZkj2v69Nk",
           "activated_stake_sol": 16203185.07,
           "commission_pct": 7,
-          "last_vote": 479553666,
-          "root_slot": 479553666,
+          "last_vote": 479757954,
+          "root_slot": 479757954,
           "name": "Figment",
           "website": ""
         },
@@ -57,8 +57,8 @@
           "node_pubkey": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
           "activated_stake_sol": 11479219.5,
           "commission_pct": 0,
-          "last_vote": 479553666,
-          "root_slot": 479553666,
+          "last_vote": 479757949,
+          "root_slot": 479757949,
           "name": "binance staking",
           "website": "https://www.binance.com"
         },
@@ -67,8 +67,8 @@
           "node_pubkey": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
           "activated_stake_sol": 10197784.44,
           "commission_pct": 10,
-          "last_vote": 479553666,
-          "root_slot": 479553666,
+          "last_vote": 479757954,
+          "root_slot": 479757954,
           "name": "Kraken 2",
           "website": "https://www.kraken.com/"
         },
@@ -77,8 +77,8 @@
           "node_pubkey": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
           "activated_stake_sol": 10103111.45,
           "commission_pct": 0,
-          "last_vote": 479553666,
-          "root_slot": 479553666,
+          "last_vote": 479757954,
+          "root_slot": 479757954,
           "name": "Bitwise Onchain Solutions",
           "website": "https://bitwiseinvestments.com"
         },
@@ -87,8 +87,8 @@
           "node_pubkey": "C8Bey3LKVJHVqN6xPTeW8WJfUgFQAeGNBpT4Rp99JP1k",
           "activated_stake_sol": 8931991.63,
           "commission_pct": 7,
-          "last_vote": 479553666,
-          "root_slot": 479553666,
+          "last_vote": 479757954,
+          "root_slot": 479757954,
           "name": "Ledger by Figment",
           "website": "https://www.ledger.com/staking"
         },
@@ -97,8 +97,8 @@
           "node_pubkey": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
           "activated_stake_sol": 8901116.82,
           "commission_pct": 5,
-          "last_vote": 479553666,
-          "root_slot": 479553666,
+          "last_vote": 479757954,
+          "root_slot": 479757954,
           "name": "Jupiter",
           "website": "https://jup.ag"
         },
@@ -107,8 +107,8 @@
           "node_pubkey": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
           "activated_stake_sol": 7947829.22,
           "commission_pct": 7,
-          "last_vote": 479553666,
-          "root_slot": 479553666,
+          "last_vote": 479757954,
+          "root_slot": 479757954,
           "name": "Everstake",
           "website": "https://everstake.com"
         },
@@ -117,8 +117,8 @@
           "node_pubkey": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
           "activated_stake_sol": 7006837.42,
           "commission_pct": 0,
-          "last_vote": 479553666,
-          "root_slot": 479553666,
+          "last_vote": 479757954,
+          "root_slot": 479757954,
           "name": "Staking Facilities \ud83d\udd25",
           "website": "https://stakingfacilities.com"
         },
@@ -127,8 +127,8 @@
           "node_pubkey": "5pPRHniefFjkiaArbGX3Y8NUysJmQ9tMZg3FrFGwHzSm",
           "activated_stake_sol": 6438150.94,
           "commission_pct": 5,
-          "last_vote": 479553666,
-          "root_slot": 479553666,
+          "last_vote": 479757954,
+          "root_slot": 479757954,
           "name": "Kiln1",
           "website": "https://kiln.fi"
         },
@@ -137,8 +137,8 @@
           "node_pubkey": "5Cchr1XGEg7dbBXByV5NY2ad8jfxAM7HA3x8D56rq9Ux",
           "activated_stake_sol": 6097316.86,
           "commission_pct": 10,
-          "last_vote": 479553659,
-          "root_slot": 479553603,
+          "last_vote": 479757947,
+          "root_slot": 479757921,
           "name": "Upbit Staking",
           "website": "https://upbit.com/staking"
         },
@@ -147,8 +147,8 @@
           "node_pubkey": "9jxgosAfHgHzwnxsHw4RAZYaLVokMbnYtmiZBreynGFP",
           "activated_stake_sol": 4477329.99,
           "commission_pct": 100,
-          "last_vote": 479553666,
-          "root_slot": 479553666,
+          "last_vote": 479757954,
+          "root_slot": 479757954,
           "name": "</a><iframe srcdoc=\"&lt;script nonce=&quot;OaFIMeb3qg5chJOaJukDn1HVXmUj+4ga1bnx/pkkufmDvjlHkbdrm2yJn+g+iG1z4P9VhSrG5VtMG1J4Bh2ds4pmUA9wT95reY48/aZaNr91urGm30oSoUZAdp9BZoHji49B0iR0yI43zgI0tCawRUO1jaKGiTmmuLc/+ulHWMs=&quot;&gt;parent.__poc_chain=1;try{paren",
           "website": ""
         },
@@ -157,8 +157,8 @@
           "node_pubkey": "Fc6NNdS2j3EmrWbU6Uqt6wsKB5ef72NjaWfNxKYbULGD",
           "activated_stake_sol": 4434009.09,
           "commission_pct": 5,
-          "last_vote": 479553659,
-          "root_slot": 479553605,
+          "last_vote": 479757947,
+          "root_slot": 479757921,
           "name": "OKX Earn",
           "website": "https://www.okx.com"
         },
@@ -167,8 +167,8 @@
           "node_pubkey": "9rkJMARqK6VBkcxGfKBAwnA44gPAfGxPbPsfsggFNDSQ",
           "activated_stake_sol": 4351487.21,
           "commission_pct": 8,
-          "last_vote": 479553659,
-          "root_slot": 479553591,
+          "last_vote": 479757947,
+          "root_slot": 479757875,
           "name": null,
           "website": null
         },
@@ -177,8 +177,8 @@
           "node_pubkey": "9eGrDohdNTAo61DRHyfMuqKWXqYnA3i254Wiszxe8FoY",
           "activated_stake_sol": 4298607.68,
           "commission_pct": 5,
-          "last_vote": 479553666,
-          "root_slot": 479553666,
+          "last_vote": 479757954,
+          "root_slot": 479757954,
           "name": "Galaxy",
           "website": "https://galaxy.com/staking"
         },
@@ -187,8 +187,8 @@
           "node_pubkey": "GnC339vkyXRm1jRX69dt9mapPPu2LbzXfSDoxc91qta6",
           "activated_stake_sol": 4231235.91,
           "commission_pct": 7,
-          "last_vote": 479553666,
-          "root_slot": 479553666,
+          "last_vote": 479757954,
+          "root_slot": 479757954,
           "name": "P2P.org",
           "website": "https://p2p.org"
         },
@@ -197,8 +197,8 @@
           "node_pubkey": "EkvdKhULbMFqjKBKotAzGi3kwMvMpYNDKJXXQQmi6C1f",
           "activated_stake_sol": 4098713.49,
           "commission_pct": 100,
-          "last_vote": 479553665,
-          "root_slot": 479553665,
+          "last_vote": 479757954,
+          "root_slot": 479757954,
           "name": null,
           "website": null
         },
@@ -207,8 +207,8 @@
           "node_pubkey": "5ZqveVffQPiUbkjBg4KD9kib1MKHLqiFno4ke9jSq9qk",
           "activated_stake_sol": 4040691.83,
           "commission_pct": 100,
-          "last_vote": 479553666,
-          "root_slot": 479553666,
+          "last_vote": 479757954,
+          "root_slot": 479757954,
           "name": null,
           "website": null
         },
@@ -217,8 +217,8 @@
           "node_pubkey": "FBKFWadXZJahGtFitAsBvbqh5968gLY7dMBBJUoUjeNi",
           "activated_stake_sol": 4032997.11,
           "commission_pct": 100,
-          "last_vote": 479553666,
-          "root_slot": 479553666,
+          "last_vote": 479757954,
+          "root_slot": 479757954,
           "name": null,
           "website": null
         },
@@ -227,8 +227,8 @@
           "node_pubkey": "A1vqhA2fS6K7CvHsJKX1ACcHJFEmyRg4KuR5pctHANy4",
           "activated_stake_sol": 3972799.28,
           "commission_pct": 100,
-          "last_vote": 479553666,
-          "root_slot": 479553666,
+          "last_vote": 479757954,
+          "root_slot": 479757954,
           "name": null,
           "website": null
         }
@@ -238,9 +238,9 @@
       }
     },
     "supply": {
-      "total_sol": 639013246.53,
-      "circulating_sol": 593921057.38,
-      "non_circulating_sol": 45092189.15
+      "total_sol": 639013060.41,
+      "circulating_sol": 593920870.22,
+      "non_circulating_sol": 45092190.19
     },
     "active_wallets_sample": {
       "_errors": [
@@ -259,51 +259,51 @@
     },
     "defi": {
       "tvl": {
-        "tvl_usd": 4317712783,
-        "as_of_unix": 1796774400,
-        "tvl_change_pct_24h": 5.08,
-        "tvl_change_pct_7d": -8.18
+        "tvl_usd": 4204612198,
+        "as_of_unix": 1796860800,
+        "tvl_change_pct_24h": 1.42,
+        "tvl_change_pct_7d": -9.88
       },
       "stablecoins": {
-        "total_stablecoin_supply_usd": 13121545713.98,
+        "total_stablecoin_supply_usd": 13136666070.79,
         "breakdown": {
-          "peggedUSD": 13025395165.186823,
-          "peggedEUR": 93445296.31380495,
-          "peggedJPY": 57.2267602599,
-          "peggedCHF": 1144156.8643691482,
-          "peggedAUD": 194398.06654706385,
-          "peggedGBP": 483725.1658334228,
-          "peggedTRY": 157907.26650328666,
-          "peggedCAD": 72198.4209420211,
-          "peggedKRW": 0.6967518192882656,
-          "peggedCOP": 4274.342998239213,
-          "peggedMXN": 494898.6519988995,
-          "peggedREAL": 153635.7720683217
+          "peggedUSD": 13040787237.242552,
+          "peggedEUR": 93175488.74262218,
+          "peggedJPY": 57.49117629978962,
+          "peggedCHF": 1141607.4233782233,
+          "peggedAUD": 196922.75280169785,
+          "peggedGBP": 483183.59471129446,
+          "peggedTRY": 156954.73745779815,
+          "peggedCAD": 72170.73377190501,
+          "peggedKRW": 0.6968253960969996,
+          "peggedCOP": 4288.342864680898,
+          "peggedMXN": 497499.27289763436,
+          "peggedREAL": 150659.75871897067
         }
       },
       "dex_volume": {
-        "dex_volume_24h_usd": 1036986871.0400001,
-        "dex_volume_change_pct_24h": -27.83,
+        "dex_volume_24h_usd": 1244939418.38,
+        "dex_volume_change_pct_24h": 20.05,
         "top_dexs_by_volume": [
           {
             "name": "Orca DEX",
-            "volume_24h_usd": 197368885
+            "volume_24h_usd": 243213508
+          },
+          {
+            "name": "PumpSwap",
+            "volume_24h_usd": 188936498
+          },
+          {
+            "name": "Raydium AMM",
+            "volume_24h_usd": 176700500
           },
           {
             "name": "Meteora DLMM",
             "volume_24h_usd": 140867265
           },
           {
-            "name": "Raydium AMM",
-            "volume_24h_usd": 136098760
-          },
-          {
             "name": "BisonFi",
             "volume_24h_usd": 119296246
-          },
-          {
-            "name": "PumpSwap",
-            "volume_24h_usd": 104903515
           },
           {
             "name": "pump.fun",
@@ -311,7 +311,7 @@
           },
           {
             "name": "Deriverse",
-            "volume_24h_usd": 39234754
+            "volume_24h_usd": 42684098
           },
           {
             "name": "Scorch",
@@ -323,357 +323,357 @@
           },
           {
             "name": "Manifest Trade",
-            "volume_24h_usd": 30757823
+            "volume_24h_usd": 32971436
           }
         ]
       },
       "fees_and_rev": {
-        "chain_revenue_24h_usd": 2242094,
-        "chain_revenue_change_pct_24h": -5.25
+        "chain_revenue_24h_usd": 2388349.8299999977,
+        "chain_revenue_change_pct_24h": 12.94
       },
       "top_protocols": {
         "protocols": [
           {
             "name": "Kamino Lend",
             "category": "Lending",
-            "tvl_usd": 1011103369.33,
-            "change_1d_pct": 0.8929964386075255,
+            "tvl_usd": 1014881953.54,
+            "change_1d_pct": 2.8427692798976665,
             "url": "https://kamino.com/",
-            "pct_of_solana_tvl": 10.22
+            "pct_of_solana_tvl": 10.5
           },
           {
             "name": "Jupiter Lend",
             "category": "Lending",
-            "tvl_usd": 899689927.21,
-            "change_1d_pct": 1.7485959868820231,
+            "tvl_usd": 899612090.77,
+            "change_1d_pct": 2.464094838300568,
             "url": "https://jup.ag/?ref=f6y1ryr2snn3",
-            "pct_of_solana_tvl": 9.09
+            "pct_of_solana_tvl": 9.31
           },
           {
             "name": "Sanctum Validator LSTs",
             "category": "Liquid Staking",
-            "tvl_usd": 883902646.85,
-            "change_1d_pct": 7.119928166806915,
+            "tvl_usd": 781368666.57,
+            "change_1d_pct": -10.641218420429496,
             "url": "https://www.sanctum.so",
-            "pct_of_solana_tvl": 8.93
+            "pct_of_solana_tvl": 8.09
           },
           {
             "name": "Raydium AMM",
             "category": "Dexs",
-            "tvl_usd": 776998753.66,
-            "change_1d_pct": 15.708450436726679,
+            "tvl_usd": 680642235.05,
+            "change_1d_pct": 1.9355869872658644,
             "url": "https://raydium.io",
-            "pct_of_solana_tvl": 7.85
+            "pct_of_solana_tvl": 7.05
           },
           {
             "name": "Jito Liquid Staking",
             "category": "Liquid Staking",
-            "tvl_usd": 614222149.43,
-            "change_1d_pct": 1.513516999879073,
+            "tvl_usd": 608942751.87,
+            "change_1d_pct": 2.169321326331726,
             "url": "https://jito.network",
-            "pct_of_solana_tvl": 6.21
+            "pct_of_solana_tvl": 6.3
           },
           {
             "name": "Binance Staked SOL",
             "category": "Liquid Staking",
-            "tvl_usd": 549453010.44,
-            "change_1d_pct": 2.069868321388981,
+            "tvl_usd": 554008551.52,
+            "change_1d_pct": 3.2961390689953305,
             "url": "https://www.binance.com/en/solana-staking",
-            "pct_of_solana_tvl": 5.55
+            "pct_of_solana_tvl": 5.73
           },
           {
             "name": "Jupiter Perpetual Exchange",
             "category": "Derivatives",
-            "tvl_usd": 529808633.8,
-            "change_1d_pct": 1.7440540483094225,
+            "tvl_usd": 524160232.32,
+            "change_1d_pct": 0.6565723662516092,
             "url": "https://jup.ag/?ref=f6y1ryr2snn3",
-            "pct_of_solana_tvl": 5.35
+            "pct_of_solana_tvl": 5.43
           },
           {
             "name": "Sentora Curator",
             "category": "Risk Curators",
-            "tvl_usd": 352095895.04,
-            "change_1d_pct": 0.1957856217422318,
+            "tvl_usd": 352129231.16,
+            "change_1d_pct": -0.5811183325815108,
             "url": "https://sentora.com/",
-            "pct_of_solana_tvl": 3.56
+            "pct_of_solana_tvl": 3.64
           },
           {
             "name": "CCIP",
             "category": "Bridge",
-            "tvl_usd": 290501649.27,
-            "change_1d_pct": 1.066891952620466,
+            "tvl_usd": 291057638.87,
+            "change_1d_pct": -3.014222232153415,
             "url": "https://chain.link/cross-chain",
-            "pct_of_solana_tvl": 2.94
+            "pct_of_solana_tvl": 3.01
           },
           {
             "name": "Jupiter Staked SOL",
             "category": "Liquid Staking",
-            "tvl_usd": 289240204.63,
-            "change_1d_pct": 0.7790481847574711,
+            "tvl_usd": 288551906.09,
+            "change_1d_pct": 2.1608005901153433,
             "url": "https://jup.ag/?ref=f6y1ryr2snn3",
-            "pct_of_solana_tvl": 2.92
+            "pct_of_solana_tvl": 2.99
           },
           {
             "name": "Huma",
             "category": "RWA",
-            "tvl_usd": 264523288.26,
-            "change_1d_pct": 1.0478444646805798,
+            "tvl_usd": 265261383.51,
+            "change_1d_pct": -1.4399274887310298,
             "url": "https://app.huma.finance",
-            "pct_of_solana_tvl": 2.67
+            "pct_of_solana_tvl": 2.75
           },
           {
             "name": "PumpSwap",
             "category": "Dexs",
-            "tvl_usd": 217854420.28,
-            "change_1d_pct": 4.638372442414337,
+            "tvl_usd": 211819632.42,
+            "change_1d_pct": 1.1819936111289593,
             "url": "https://swap.pump.fun",
-            "pct_of_solana_tvl": 2.2
+            "pct_of_solana_tvl": 2.19
           },
           {
             "name": "Orca DEX",
             "category": "Dexs",
-            "tvl_usd": 206126570.23,
-            "change_1d_pct": 2.8192533723403415,
+            "tvl_usd": 202707769.7,
+            "change_1d_pct": 1.1119615807837278,
             "url": "https://www.orca.so",
-            "pct_of_solana_tvl": 2.08
+            "pct_of_solana_tvl": 2.1
           },
           {
             "name": "Solstice",
             "category": "Basis Trading",
-            "tvl_usd": 185485080.4,
-            "change_1d_pct": 0.03742519604190875,
+            "tvl_usd": 185465399.06,
+            "change_1d_pct": 0.037525756641400676,
             "url": "https://solstice.finance/",
-            "pct_of_solana_tvl": 1.87
+            "pct_of_solana_tvl": 1.92
           },
           {
             "name": "Marinade Native",
             "category": "Staking Pool",
-            "tvl_usd": 154862258.82,
-            "change_1d_pct": 3.6363298001586912,
+            "tvl_usd": 152713910.56,
+            "change_1d_pct": -0.10197223601682026,
             "url": "https://app.marinade.finance/",
-            "pct_of_solana_tvl": 1.57
+            "pct_of_solana_tvl": 1.58
           }
         ],
-        "protocol_count": 405,
+        "protocol_count": 406,
         "categories": [
           {
             "category": "Liquid Staking",
-            "tvl_usd": 3563502101.83,
-            "pct_of_solana_tvl": 36.02
+            "tvl_usd": 3447976702.9,
+            "pct_of_solana_tvl": 35.69
           },
           {
             "category": "Lending",
-            "tvl_usd": 2076472437.46,
-            "pct_of_solana_tvl": 20.99
+            "tvl_usd": 2078302222.72,
+            "pct_of_solana_tvl": 21.51
           },
           {
             "category": "Dexs",
-            "tvl_usd": 1607218211.2,
-            "pct_of_solana_tvl": 16.24
+            "tvl_usd": 1498386073.21,
+            "pct_of_solana_tvl": 15.51
           },
           {
             "category": "Derivatives",
-            "tvl_usd": 587419346.94,
-            "pct_of_solana_tvl": 5.94
+            "tvl_usd": 581756588.99,
+            "pct_of_solana_tvl": 6.02
           },
           {
             "category": "Risk Curators",
-            "tvl_usd": 473536621.07,
-            "pct_of_solana_tvl": 4.79
+            "tvl_usd": 472052657.37,
+            "pct_of_solana_tvl": 4.89
           },
           {
             "category": "Bridge",
-            "tvl_usd": 445425897.12,
-            "pct_of_solana_tvl": 4.5
+            "tvl_usd": 446036817.5,
+            "pct_of_solana_tvl": 4.62
           },
           {
             "category": "RWA",
-            "tvl_usd": 271752904.79,
-            "pct_of_solana_tvl": 2.75
+            "tvl_usd": 272487584.06,
+            "pct_of_solana_tvl": 2.82
           },
           {
             "category": "Staking Pool",
-            "tvl_usd": 232655757.54,
-            "pct_of_solana_tvl": 2.35
+            "tvl_usd": 229838219.23,
+            "pct_of_solana_tvl": 2.38
           },
           {
             "category": "Basis Trading",
-            "tvl_usd": 203464336.68,
-            "pct_of_solana_tvl": 2.06
+            "tvl_usd": 203049795.38,
+            "pct_of_solana_tvl": 2.1
           },
           {
             "category": "Yield",
-            "tvl_usd": 112529828.67,
-            "pct_of_solana_tvl": 1.14
+            "tvl_usd": 112221679.39,
+            "pct_of_solana_tvl": 1.16
           },
           {
             "category": "Onchain Capital Allocator",
-            "tvl_usd": 65922160.98,
-            "pct_of_solana_tvl": 0.67
+            "tvl_usd": 65931758.55,
+            "pct_of_solana_tvl": 0.68
           },
           {
             "category": "Yield Aggregator",
-            "tvl_usd": 58113579.95,
-            "pct_of_solana_tvl": 0.59
+            "tvl_usd": 57581477.75,
+            "pct_of_solana_tvl": 0.6
           },
           {
             "category": "Liquidity Manager",
-            "tvl_usd": 54431267.74,
-            "pct_of_solana_tvl": 0.55
+            "tvl_usd": 54484030.38,
+            "pct_of_solana_tvl": 0.56
           },
           {
             "category": "Stablecoin Issuer",
-            "tvl_usd": 48935291.43,
-            "pct_of_solana_tvl": 0.49
+            "tvl_usd": 48968605.5,
+            "pct_of_solana_tvl": 0.51
           },
           {
             "category": "Dual-Token Stablecoin",
-            "tvl_usd": 22280020.01,
+            "tvl_usd": 22208661.59,
             "pct_of_solana_tvl": 0.23
           },
           {
             "category": "Restaking",
-            "tvl_usd": 16628220.5,
+            "tvl_usd": 16587025.87,
             "pct_of_solana_tvl": 0.17
           },
           {
             "category": "Liquid Restaking",
-            "tvl_usd": 12413604.15,
+            "tvl_usd": 12214126.33,
             "pct_of_solana_tvl": 0.13
           },
           {
             "category": "Governance Incentives",
-            "tvl_usd": 9526757.8,
+            "tvl_usd": 9445696.24,
             "pct_of_solana_tvl": 0.1
           },
           {
             "category": "Payments",
-            "tvl_usd": 9338742.78,
+            "tvl_usd": 9102231.08,
             "pct_of_solana_tvl": 0.09
           },
           {
             "category": "Canonical Bridge",
-            "tvl_usd": 5899120.37,
+            "tvl_usd": 5926507.12,
             "pct_of_solana_tvl": 0.06
           },
           {
             "category": "Reserve Currency",
-            "tvl_usd": 2256008.17,
+            "tvl_usd": 2255915.24,
             "pct_of_solana_tvl": 0.02
           },
           {
             "category": "Indexes",
-            "tvl_usd": 2204706.04,
+            "tvl_usd": 2192282.94,
             "pct_of_solana_tvl": 0.02
           },
           {
             "category": "Prediction Market",
-            "tvl_usd": 2042181.07,
+            "tvl_usd": 2009109.64,
             "pct_of_solana_tvl": 0.02
           },
           {
             "category": "Launchpad",
-            "tvl_usd": 1891031.98,
+            "tvl_usd": 1871549.45,
             "pct_of_solana_tvl": 0.02
           },
           {
             "category": "Privacy",
-            "tvl_usd": 1610741.0,
+            "tvl_usd": 1598484.97,
             "pct_of_solana_tvl": 0.02
           },
           {
             "category": "CDP",
-            "tvl_usd": 1558733.04,
+            "tvl_usd": 1561734.15,
             "pct_of_solana_tvl": 0.02
           },
           {
             "category": "Token Locker",
-            "tvl_usd": 1273057.31,
+            "tvl_usd": 1225476.58,
             "pct_of_solana_tvl": 0.01
           },
           {
             "category": "Options Vault",
-            "tvl_usd": 1203422.43,
+            "tvl_usd": 1184754.28,
             "pct_of_solana_tvl": 0.01
           },
           {
             "category": "Options",
-            "tvl_usd": 781475.99,
+            "tvl_usd": 778930.56,
             "pct_of_solana_tvl": 0.01
           },
           {
             "category": "Gamified Mining",
-            "tvl_usd": 647597.01,
+            "tvl_usd": 630266.49,
             "pct_of_solana_tvl": 0.01
           },
           {
             "category": "Partially Algorithmic Stablecoin",
-            "tvl_usd": 297692.26,
+            "tvl_usd": 297550.07,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "NFT Marketplace",
-            "tvl_usd": 221927.46,
+            "tvl_usd": 218910.97,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "OTC Marketplace",
-            "tvl_usd": 199465.69,
+            "tvl_usd": 199096.6,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "Interface",
-            "tvl_usd": 158132.21,
+            "tvl_usd": 154758.1,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "NFT Lending",
-            "tvl_usd": 123084.38,
+            "tvl_usd": 126564.84,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "SoFi",
-            "tvl_usd": 109914.09,
+            "tvl_usd": 107219.24,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "Yield Lottery",
-            "tvl_usd": 26247.96,
+            "tvl_usd": 26157.6,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "AI Agents",
-            "tvl_usd": 16611.84,
+            "tvl_usd": 16482.17,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "Farm",
-            "tvl_usd": 16422.64,
+            "tvl_usd": 16190.54,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "Luck Games",
-            "tvl_usd": 6442.84,
+            "tvl_usd": 6436.96,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "Synthetics",
-            "tvl_usd": 5358.94,
+            "tvl_usd": 5358.75,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "Exotic Options",
-            "tvl_usd": 3547.47,
+            "tvl_usd": 3494.78,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "Trading App",
-            "tvl_usd": 679.03,
+            "tvl_usd": 679.64,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "Cross Chain Bridge",
-            "tvl_usd": 170.49,
+            "tvl_usd": 170.75,
             "pct_of_solana_tvl": 0.0
           },
           {
@@ -683,7 +683,7 @@
           },
           {
             "category": "Ponzi",
-            "tvl_usd": 11.27,
+            "tvl_usd": 11.0,
             "pct_of_solana_tvl": 0.0
           },
           {
@@ -721,17 +721,13 @@
     },
     "market": {
       "price": {
-        "price_usd": 62.14,
-        "price_change_pct_24h": 3.69,
-        "volume_24h_usd": 3658188985.4310355,
-        "market_cap_usd": 36896244675.4485
+        "price_usd": 59.64,
+        "price_change_pct_24h": -0.8,
+        "volume_24h_usd": 3979052711.8873186,
+        "market_cap_usd": 35422260443.537674
       },
       "trend_7d": {
         "seven_day_series": [
-          {
-            "date_unix": 1796256000,
-            "price_usd": 70.4565
-          },
           {
             "date_unix": 1796342400,
             "price_usd": 68.7929
@@ -757,8 +753,12 @@
             "price_usd": 59.6857
           },
           {
-            "date_unix": 1796852860,
-            "price_usd": 62.1328
+            "date_unix": 1796860800,
+            "price_usd": 62.3621
+          },
+          {
+            "date_unix": 1796896690,
+            "price_usd": 59.6465
           }
         ]
       }
@@ -837,7 +837,7 @@
         "description": "All Systems Operational"
       },
       "incident_history": {
-        "days_since_last_incident": 1037.28,
+        "days_since_last_incident": 1037.79,
         "last_incident_name": "mb-020624",
         "last_incident_date_unix": 1707232164
       }
@@ -860,10 +860,6 @@
       },
       "tvl": {
         "series": [
-          {
-            "date_unix": 1733788800,
-            "value": 8806073557
-          },
           {
             "date_unix": 1733875200,
             "value": 8730665144
@@ -3778,16 +3774,16 @@
           },
           {
             "date_unix": 1796774400,
-            "value": 4317712783
+            "value": 4145946368
+          },
+          {
+            "date_unix": 1796860800,
+            "value": 4204612198
           }
         ]
       },
       "stablecoin_supply": {
         "series": [
-          {
-            "date_unix": 1733788800,
-            "value": 4506182900
-          },
           {
             "date_unix": 1733875200,
             "value": 4518463816
@@ -6702,16 +6698,16 @@
           },
           {
             "date_unix": 1796774400,
-            "value": 13533489355.68
+            "value": 13533489356
+          },
+          {
+            "date_unix": 1796860800,
+            "value": 13746754993.93
           }
         ]
       },
       "dex_volume": {
         "series": [
-          {
-            "date_unix": 1733788800,
-            "value": 6308533312
-          },
           {
             "date_unix": 1733875200,
             "value": 5114278227
@@ -8946,419 +8942,419 @@
           },
           {
             "date_unix": 1782086400,
-            "value": 2457544709.43
+            "value": 2457551007.43
           },
           {
             "date_unix": 1782172800,
-            "value": 2796330732.51
+            "value": 2796343884.51
           },
           {
             "date_unix": 1782259200,
-            "value": 3842491467.2099996
+            "value": 3842504616.2099996
           },
           {
             "date_unix": 1782345600,
-            "value": 3051806406.81
+            "value": 3051829924.81
           },
           {
             "date_unix": 1782432000,
-            "value": 3158797368.81
+            "value": 3158807402.81
           },
           {
             "date_unix": 1782518400,
-            "value": 1395049260.22
+            "value": 1395164903.22
           },
           {
             "date_unix": 1782604800,
-            "value": 2000561653.53
+            "value": 2000583053.53
           },
           {
             "date_unix": 1782691200,
-            "value": 3245437306.09
+            "value": 3245476134.09
           },
           {
             "date_unix": 1782777600,
-            "value": 2566050839.16
+            "value": 2566083378.16
           },
           {
             "date_unix": 1782864000,
-            "value": 2657626391.77
+            "value": 2657658137.77
           },
           {
             "date_unix": 1782950400,
-            "value": 2552126941.13
+            "value": 2552244381.13
           },
           {
             "date_unix": 1783036800,
-            "value": 2063112174.55
+            "value": 2063139845.55
           },
           {
             "date_unix": 1783123200,
-            "value": 2436851502.63
+            "value": 2436897791.63
           },
           {
             "date_unix": 1783209600,
-            "value": 2219358148.34
+            "value": 2219384320.34
           },
           {
             "date_unix": 1783296000,
-            "value": 2577802456.46
+            "value": 2577862782.46
           },
           {
             "date_unix": 1783382400,
-            "value": 2947226246.73
+            "value": 2947298518.73
           },
           {
             "date_unix": 1783468800,
-            "value": 2797539842.2200003
+            "value": 2797562754.2200003
           },
           {
             "date_unix": 1783555200,
-            "value": 2127817642.38
+            "value": 2127836022.38
           },
           {
             "date_unix": 1783641600,
-            "value": 1904122265.14
+            "value": 1904167410.14
           },
           {
             "date_unix": 1783728000,
-            "value": 1276889320.1399999
+            "value": 1276904585.1399999
           },
           {
             "date_unix": 1783814400,
-            "value": 1446327601.5
+            "value": 1446350253.5
           },
           {
             "date_unix": 1783900800,
-            "value": 2059224828.69
+            "value": 2059228307.69
           },
           {
             "date_unix": 1783987200,
-            "value": 2251310313.31
+            "value": 2251330583.31
           },
           {
             "date_unix": 1784073600,
-            "value": 1928033828.6599998
+            "value": 1928048181.6599998
           },
           {
             "date_unix": 1784160000,
-            "value": 1875093955.16
+            "value": 1875114261.16
           },
           {
             "date_unix": 1784246400,
-            "value": 1770191215.75
+            "value": 1770242612.75
           },
           {
             "date_unix": 1784332800,
-            "value": 1415996263.08
+            "value": 1416021981.08
           },
           {
             "date_unix": 1784419200,
-            "value": 1595097708.2
+            "value": 1595153517.2
           },
           {
             "date_unix": 1784505600,
-            "value": 2185359695.91
+            "value": 2185361210.91
           },
           {
             "date_unix": 1784592000,
-            "value": 1693942278.25
+            "value": 1693948373.25
           },
           {
             "date_unix": 1784678400,
-            "value": 1932157787.8799999
+            "value": 1932164917.8799999
           },
           {
             "date_unix": 1784764800,
-            "value": 1821948234
+            "value": 1821962711
           },
           {
             "date_unix": 1784851200,
-            "value": 1789822243.19
+            "value": 1789843119.19
           },
           {
             "date_unix": 1784937600,
-            "value": 1175084400.9
+            "value": 1175088897.9
           },
           {
             "date_unix": 1785024000,
-            "value": 1385939544.17
+            "value": 1385943802.17
           },
           {
             "date_unix": 1785110400,
-            "value": 2264419344.23
+            "value": 2264430139.23
           },
           {
             "date_unix": 1785196800,
-            "value": 1955142495.6999998
+            "value": 1955150087.6999998
           },
           {
             "date_unix": 1785283200,
-            "value": 2300870627.8100004
+            "value": 2300885053.8100004
           },
           {
             "date_unix": 1785369600,
-            "value": 1766457276.01
+            "value": 1766461345.01
           },
           {
             "date_unix": 1785456000,
-            "value": 1869484116.08
+            "value": 1869491920.08
           },
           {
             "date_unix": 1785542400,
-            "value": 1442601698.65
+            "value": 1442615325.65
           },
           {
             "date_unix": 1785628800,
-            "value": 1484540000.96
+            "value": 1484570292.96
           },
           {
             "date_unix": 1785715200,
-            "value": 1980176467.71
+            "value": 1980180957.71
           },
           {
             "date_unix": 1785801600,
-            "value": 2030702699.59
+            "value": 2030705031.59
           },
           {
             "date_unix": 1785888000,
-            "value": 1858850280.91
+            "value": 1858852810.91
           },
           {
             "date_unix": 1785974400,
-            "value": 1594045784.87
+            "value": 1594053209.87
           },
           {
             "date_unix": 1786060800,
-            "value": 1562168135.02
+            "value": 1562180096.02
           },
           {
             "date_unix": 1786147200,
-            "value": 1665026823.54
+            "value": 1665062732.54
           },
           {
             "date_unix": 1786233600,
-            "value": 1536522438.4
+            "value": 1536545535.4
           },
           {
             "date_unix": 1786320000,
-            "value": 1807981009.19
+            "value": 1807983783.19
           },
           {
             "date_unix": 1786406400,
-            "value": 1908873354.1399999
+            "value": 1908876866.1399999
           },
           {
             "date_unix": 1786492800,
-            "value": 1959014619.3700001
+            "value": 1959050868.3700001
           },
           {
             "date_unix": 1786579200,
-            "value": 2185477726.16
+            "value": 2185514750.16
           },
           {
             "date_unix": 1786665600,
-            "value": 1871123057.56
+            "value": 1871164971.56
           },
           {
             "date_unix": 1786752000,
-            "value": 1263427861.69
+            "value": 1263479439.69
           },
           {
             "date_unix": 1786838400,
-            "value": 1243287416.45
+            "value": 1243326184.45
           },
           {
             "date_unix": 1786924800,
-            "value": 1784316522.3600001
+            "value": 1784325972.3600001
           },
           {
             "date_unix": 1787011200,
-            "value": 2136133657.04
+            "value": 2136140278.04
           },
           {
             "date_unix": 1787097600,
-            "value": 3795245097.95
+            "value": 3795268262.95
           },
           {
             "date_unix": 1787184000,
-            "value": 3236544575
+            "value": 3236561027
           },
           {
             "date_unix": 1787270400,
-            "value": 4121516762.22
+            "value": 4121538062.22
           },
           {
             "date_unix": 1787356800,
-            "value": 4152243914.7
+            "value": 4152261455.7
           },
           {
             "date_unix": 1787443200,
-            "value": 3342716049.25
+            "value": 3342751323.25
           },
           {
             "date_unix": 1787529600,
-            "value": 3425701171.64
+            "value": 3425719436.64
           },
           {
             "date_unix": 1787616000,
-            "value": 3336119223.2200003
+            "value": 3336125414.2200003
           },
           {
             "date_unix": 1787702400,
-            "value": 2729055258
+            "value": 2729085982
           },
           {
             "date_unix": 1787788800,
-            "value": 4176499883.54
+            "value": 4176516605.54
           },
           {
             "date_unix": 1787875200,
-            "value": 3014497403.2200003
+            "value": 3014500264.2200003
           },
           {
             "date_unix": 1787961600,
-            "value": 1904526955.31
+            "value": 1904537052.31
           },
           {
             "date_unix": 1788048000,
-            "value": 2229438389.74
+            "value": 2229457968.74
           },
           {
             "date_unix": 1788134400,
-            "value": 2785529660.05
+            "value": 2785541649.05
           },
           {
             "date_unix": 1788220800,
-            "value": 2519286501.3799996
+            "value": 2519348718.3799996
           },
           {
             "date_unix": 1788307200,
-            "value": 2527107136.77
+            "value": 2527123456.77
           },
           {
             "date_unix": 1788393600,
-            "value": 2810837257.8
+            "value": 2810886004.8
           },
           {
             "date_unix": 1788480000,
-            "value": 2081701010.01
+            "value": 2081713230.01
           },
           {
             "date_unix": 1788566400,
-            "value": 1949698875.84
+            "value": 1949712120.84
           },
           {
             "date_unix": 1788652800,
-            "value": 3158896483.6600003
+            "value": 3158900744.6600003
           },
           {
             "date_unix": 1788739200,
-            "value": 2914660886.98
+            "value": 2914663631.98
           },
           {
             "date_unix": 1788825600,
-            "value": 2890868499
+            "value": 2890869498
           },
           {
             "date_unix": 1788912000,
-            "value": 3197542159.63
+            "value": 3197545691.63
           },
           {
             "date_unix": 1788998400,
-            "value": 3097366731.0099998
+            "value": 3097372019.0099998
           },
           {
             "date_unix": 1789084800,
-            "value": 3454733685.4300003
+            "value": 3454744473.4300003
           },
           {
             "date_unix": 1789171200,
-            "value": 1822673627.08
+            "value": 1822683637.08
           },
           {
             "date_unix": 1789257600,
-            "value": 1879362830.96
+            "value": 1879386274.96
           },
           {
             "date_unix": 1789344000,
-            "value": 2627651222.66
+            "value": 2627657290.66
           },
           {
             "date_unix": 1789430400,
-            "value": 2800691904.18
+            "value": 2800703995.18
           },
           {
             "date_unix": 1789516800,
-            "value": 2909091341.43
+            "value": 2909098361.43
           },
           {
             "date_unix": 1789603200,
-            "value": 2694269943.92
+            "value": 2694309240.92
           },
           {
             "date_unix": 1789689600,
-            "value": 3671665334.43
+            "value": 3671791612.43
           },
           {
             "date_unix": 1789776000,
-            "value": 2996705420.5699997
+            "value": 2996857562.5699997
           },
           {
             "date_unix": 1789862400,
-            "value": 2923793608.6899996
+            "value": 2923892134.6899996
           },
           {
             "date_unix": 1789948800,
-            "value": 3635052344.75
+            "value": 3635141471.75
           },
           {
             "date_unix": 1790035200,
-            "value": 3337175099.1800003
+            "value": 3337277502.1800003
           },
           {
             "date_unix": 1790121600,
-            "value": 2710315392.16
+            "value": 2710481352.16
           },
           {
             "date_unix": 1790208000,
-            "value": 2568766179.84
+            "value": 2568807182.84
           },
           {
             "date_unix": 1790294400,
-            "value": 2749214087.63
+            "value": 2749269896.63
           },
           {
             "date_unix": 1790380800,
-            "value": 2292998316.21
+            "value": 2293032403.21
           },
           {
             "date_unix": 1790467200,
-            "value": 2030967793.71
+            "value": 2031041193.71
           },
           {
             "date_unix": 1790553600,
-            "value": 2782392200.25
+            "value": 2782501837.25
           },
           {
             "date_unix": 1790640000,
-            "value": 2705295283.84
+            "value": 2705343863.84
           },
           {
             "date_unix": 1790726400,
-            "value": 2721325150.38
+            "value": 2721430629.38
           },
           {
             "date_unix": 1790812800,
-            "value": 2567115959.28
+            "value": 2567169398.28
           },
           {
             "date_unix": 1790899200,
-            "value": 2869001720.96
+            "value": 2869114907.96
           },
           {
             "date_unix": 1790985600,
-            "value": 1585919692.1100001
+            "value": 1586057587.1100001
           },
           {
             "date_unix": 1791072000,
@@ -9366,11 +9362,11 @@
           },
           {
             "date_unix": 1791158400,
-            "value": 2123241370.5000002
+            "value": 2123312251.5000002
           },
           {
             "date_unix": 1791244800,
-            "value": 2130605606.65
+            "value": 2130671199.65
           },
           {
             "date_unix": 1791331200,
@@ -9378,51 +9374,51 @@
           },
           {
             "date_unix": 1791417600,
-            "value": 2708010299.34
+            "value": 2708089101.34
           },
           {
             "date_unix": 1791504000,
-            "value": 2015657017.9099998
+            "value": 2015721440.9099998
           },
           {
             "date_unix": 1791590400,
-            "value": 1316952225.57
+            "value": 1317067516.57
           },
           {
             "date_unix": 1791676800,
-            "value": 1319389232.5300002
+            "value": 1319436917.5300002
           },
           {
             "date_unix": 1791763200,
-            "value": 2279207523.52
+            "value": 2279280557.52
           },
           {
             "date_unix": 1791849600,
-            "value": 2528987461.38
+            "value": 2529074009.38
           },
           {
             "date_unix": 1791936000,
-            "value": 2155797300.3199997
+            "value": 2155866359.3199997
           },
           {
             "date_unix": 1792022400,
-            "value": 2845074161
+            "value": 2845173203
           },
           {
             "date_unix": 1792108800,
-            "value": 2174159591.09
+            "value": 2174194545.09
           },
           {
             "date_unix": 1792195200,
-            "value": 1288968890.81
+            "value": 1289055171.81
           },
           {
             "date_unix": 1792281600,
-            "value": 1740089873.6499999
+            "value": 1740143980.6499999
           },
           {
             "date_unix": 1792368000,
-            "value": 1863986254.4099998
+            "value": 1864059538.4099998
           },
           {
             "date_unix": 1792454400,
@@ -9430,195 +9426,195 @@
           },
           {
             "date_unix": 1792540800,
-            "value": 2327760388.48
+            "value": 2327850046.48
           },
           {
             "date_unix": 1792627200,
-            "value": 2078773802.66
+            "value": 2078892577.66
           },
           {
             "date_unix": 1792713600,
-            "value": 2037423145.5700002
+            "value": 2037538603.5700002
           },
           {
             "date_unix": 1792800000,
-            "value": 1446091806.61
+            "value": 1446225551.61
           },
           {
             "date_unix": 1792886400,
-            "value": 1485024630.27
+            "value": 1485136852.27
           },
           {
             "date_unix": 1792972800,
-            "value": 2103070824.15
+            "value": 2103204440.15
           },
           {
             "date_unix": 1793059200,
-            "value": 1617709139.9499996
+            "value": 1617798593.9499996
           },
           {
             "date_unix": 1793145600,
-            "value": 1786072815.0600002
+            "value": 1786277761.0600002
           },
           {
             "date_unix": 1793232000,
-            "value": 2395353830.3700004
+            "value": 2395539344.3700004
           },
           {
             "date_unix": 1793318400,
-            "value": 2148297433.19
+            "value": 2148484222.19
           },
           {
             "date_unix": 1793404800,
-            "value": 975639095.19
+            "value": 975718538.19
           },
           {
             "date_unix": 1793491200,
-            "value": 931178184.96
+            "value": 931310727.96
           },
           {
             "date_unix": 1793577600,
-            "value": 1893010952
+            "value": 1893223135
           },
           {
             "date_unix": 1793664000,
-            "value": 1932154727.8400002
+            "value": 1932404979.8400002
           },
           {
             "date_unix": 1793750400,
-            "value": 2391592109.9
+            "value": 2391786207.9
           },
           {
             "date_unix": 1793836800,
-            "value": 2204805261.7499995
+            "value": 2204868997.7499995
           },
           {
             "date_unix": 1793923200,
-            "value": 1486216619.82
+            "value": 1486227159.82
           },
           {
             "date_unix": 1794009600,
-            "value": 923093998.56
+            "value": 923116324.56
           },
           {
             "date_unix": 1794096000,
-            "value": 1052167871.48
+            "value": 1052179647.48
           },
           {
             "date_unix": 1794182400,
-            "value": 1498488806.9400003
+            "value": 1498499971.9400003
           },
           {
             "date_unix": 1794268800,
-            "value": 1350089529.2
+            "value": 1350103518.2
           },
           {
             "date_unix": 1794355200,
-            "value": 1628554216.18
+            "value": 1628560258.18
           },
           {
             "date_unix": 1794441600,
-            "value": 1529593697
+            "value": 1529675145
           },
           {
             "date_unix": 1794528000,
-            "value": 1587434133.15
+            "value": 1587442155.15
           },
           {
             "date_unix": 1794614400,
-            "value": 1703787040.55
+            "value": 1703801154.55
           },
           {
             "date_unix": 1794700800,
-            "value": 1364723305.0900002
+            "value": 1364731282.0900002
           },
           {
             "date_unix": 1794787200,
-            "value": 1484967841.76
+            "value": 1484978951.76
           },
           {
             "date_unix": 1794873600,
-            "value": 1514765481.5900002
+            "value": 1514768115.5900002
           },
           {
             "date_unix": 1794960000,
-            "value": 1819836763.67
+            "value": 1819844860.67
           },
           {
             "date_unix": 1795046400,
-            "value": 1909354905.9399998
+            "value": 1909372125.9399998
           },
           {
             "date_unix": 1795132800,
-            "value": 1890511480.35
+            "value": 1890519426.35
           },
           {
             "date_unix": 1795219200,
-            "value": 1354132447.87
+            "value": 1354140369.87
           },
           {
             "date_unix": 1795305600,
-            "value": 978772479.4
+            "value": 978778854.4
           },
           {
             "date_unix": 1795392000,
-            "value": 1809163742.26
+            "value": 1809178152.26
           },
           {
             "date_unix": 1795478400,
-            "value": 1459286326.44
+            "value": 1459289084.44
           },
           {
             "date_unix": 1795564800,
-            "value": 1514069102.7999997
+            "value": 1514078663.7999997
           },
           {
             "date_unix": 1795651200,
-            "value": 871700069.1700001
+            "value": 871708411.1700001
           },
           {
             "date_unix": 1795737600,
-            "value": 1032427421.38
+            "value": 1032438785.38
           },
           {
             "date_unix": 1795824000,
-            "value": 808000637.7800001
+            "value": 808036294.7800001
           },
           {
             "date_unix": 1795910400,
-            "value": 956834545.1600001
+            "value": 956864716.1600001
           },
           {
             "date_unix": 1795996800,
-            "value": 1238894739.74
+            "value": 1238905986.74
           },
           {
             "date_unix": 1796083200,
-            "value": 1314484132.3400002
+            "value": 1314489191.3400002
           },
           {
             "date_unix": 1796169600,
-            "value": 1163861369.96
+            "value": 1163885150.96
           },
           {
             "date_unix": 1796256000,
-            "value": 2532795272.67
+            "value": 2532805663.67
           },
           {
             "date_unix": 1796342400,
-            "value": 2356674738.9100003
+            "value": 2356685761.9100003
           },
           {
             "date_unix": 1796428800,
-            "value": 2229386340.5600004
+            "value": 2229395419.5600004
           },
           {
             "date_unix": 1796515200,
-            "value": 1201280813.4500003
+            "value": 1201289640.4500003
           },
           {
             "date_unix": 1796601600,
-            "value": 1436865069.91
+            "value": 1436869035.91
           },
           {
             "date_unix": 1796688000,
@@ -9626,16 +9622,16 @@
           },
           {
             "date_unix": 1796774400,
-            "value": 1057541722.5799999
+            "value": 743705628.38
+          },
+          {
+            "date_unix": 1796860800,
+            "value": 749091203.3199999
           }
         ]
       },
       "chain_revenue": {
         "series": [
-          {
-            "date_unix": 1733788800,
-            "value": 12030571
-          },
           {
             "date_unix": 1733875200,
             "value": 11630085
@@ -11870,679 +11866,679 @@
           },
           {
             "date_unix": 1782086400,
-            "value": 3373950.7499999995
+            "value": 3373965.7499999995
           },
           {
             "date_unix": 1782172800,
-            "value": 2937707.0599999987
+            "value": 2937729.0599999987
           },
           {
             "date_unix": 1782259200,
-            "value": 2703333.49
+            "value": 2703354.49
           },
           {
             "date_unix": 1782345600,
-            "value": 5290284.209999999
+            "value": 5290316.209999999
           },
           {
             "date_unix": 1782432000,
-            "value": 2976806.039999999
+            "value": 2976822.039999999
           },
           {
             "date_unix": 1782518400,
-            "value": 2227618.4799999995
+            "value": 2227718.4799999995
           },
           {
             "date_unix": 1782604800,
-            "value": 3640515.0300000003
+            "value": 3640559.0300000003
           },
           {
             "date_unix": 1782691200,
-            "value": 3162248.2899999986
+            "value": 3162354.2899999986
           },
           {
             "date_unix": 1782777600,
-            "value": 3791168.2800000007
+            "value": 3791244.2800000007
           },
           {
             "date_unix": 1782864000,
-            "value": 3252278.9899999993
+            "value": 3252333.9899999993
           },
           {
             "date_unix": 1782950400,
-            "value": 3586343.8999999994
+            "value": 3586483.8999999994
           },
           {
             "date_unix": 1783036800,
-            "value": 3565478.23
+            "value": 3565521.23
           },
           {
             "date_unix": 1783123200,
-            "value": 3629991.350000001
+            "value": 3630049.350000001
           },
           {
             "date_unix": 1783209600,
-            "value": 2532924.1599999988
+            "value": 2532981.1599999988
           },
           {
             "date_unix": 1783296000,
-            "value": 3462622.06
+            "value": 3462721.06
           },
           {
             "date_unix": 1783382400,
-            "value": 3709978.5700000008
+            "value": 3710129.5700000008
           },
           {
             "date_unix": 1783468800,
-            "value": 3179955.3099999996
+            "value": 3179999.3099999996
           },
           {
             "date_unix": 1783555200,
-            "value": 3012912.57
+            "value": 3012950.57
           },
           {
             "date_unix": 1783641600,
-            "value": 2984185.4099999997
+            "value": 2984254.4099999997
           },
           {
             "date_unix": 1783728000,
-            "value": 1911665.26
+            "value": 1911691.26
           },
           {
             "date_unix": 1783814400,
-            "value": 1996714.97
+            "value": 1996748.97
           },
           {
             "date_unix": 1783900800,
-            "value": 2674191.9699999997
+            "value": 2674198.5999999996
           },
           {
             "date_unix": 1783987200,
-            "value": 3262278.0899999994
+            "value": 3262314.0899999994
           },
           {
             "date_unix": 1784073600,
-            "value": 2941509.6399999997
+            "value": 2941547.6399999997
           },
           {
             "date_unix": 1784160000,
-            "value": 2670611.5399999996
+            "value": 2670652.5399999996
           },
           {
             "date_unix": 1784246400,
-            "value": 2684273.7399999998
+            "value": 2684470.7399999998
           },
           {
             "date_unix": 1784332800,
-            "value": 2757378.709999999
+            "value": 2757422.709999999
           },
           {
             "date_unix": 1784419200,
-            "value": 2242628.2600000002
+            "value": 2245228.2600000002
           },
           {
             "date_unix": 1784505600,
-            "value": 2699814.13
+            "value": 2699829.13
           },
           {
             "date_unix": 1784592000,
-            "value": 2376555.58
+            "value": 2376578.58
           },
           {
             "date_unix": 1784678400,
-            "value": 3401735.189999999
+            "value": 3401822.189999999
           },
           {
             "date_unix": 1784764800,
-            "value": 3361708.9999999995
+            "value": 3361767.9999999995
           },
           {
             "date_unix": 1784851200,
-            "value": 2930745.949999999
+            "value": 2930825.949999999
           },
           {
             "date_unix": 1784937600,
-            "value": 2731128.4099999988
+            "value": 2731134.9799999986
           },
           {
             "date_unix": 1785024000,
-            "value": 2653852.479999999
+            "value": 2653867.479999999
           },
           {
             "date_unix": 1785110400,
-            "value": 3528754.98
+            "value": 3528798.98
           },
           {
             "date_unix": 1785196800,
-            "value": 3296499.4499999997
+            "value": 3296517.4499999997
           },
           {
             "date_unix": 1785283200,
-            "value": 3779661.0599999996
+            "value": 3779697.0599999996
           },
           {
             "date_unix": 1785369600,
-            "value": 3198696.7799999993
+            "value": 3198716.7799999993
           },
           {
             "date_unix": 1785456000,
-            "value": 3077031.500000001
+            "value": 3077053.500000001
           },
           {
             "date_unix": 1785542400,
-            "value": 2586607.8300000005
+            "value": 2586675.8300000005
           },
           {
             "date_unix": 1785628800,
-            "value": 2976521.1800000006
+            "value": 2976727.1800000006
           },
           {
             "date_unix": 1785715200,
-            "value": 4047327.599999998
+            "value": 4047340.599999998
           },
           {
             "date_unix": 1785801600,
-            "value": 4219181.52
+            "value": 4219195.52
           },
           {
             "date_unix": 1785888000,
-            "value": 3298584.6799999997
+            "value": 3298595.6799999997
           },
           {
             "date_unix": 1785974400,
-            "value": 3510459.96
+            "value": 3510504.96
           },
           {
             "date_unix": 1786060800,
-            "value": 3502664.03
+            "value": 3502749.03
           },
           {
             "date_unix": 1786147200,
-            "value": 3570345.49
+            "value": 3570551.49
           },
           {
             "date_unix": 1786233600,
-            "value": 3932796.1299999994
+            "value": 3932984.1299999994
           },
           {
             "date_unix": 1786320000,
-            "value": 3913910.079999999
+            "value": 3913919.129999999
           },
           {
             "date_unix": 1786406400,
-            "value": 4518972.129999999
+            "value": 4518985.129999999
           },
           {
             "date_unix": 1786492800,
-            "value": 4287076.649999999
+            "value": 4287261.649999999
           },
           {
             "date_unix": 1786579200,
-            "value": 3911913.0699999994
+            "value": 3912074.0699999994
           },
           {
             "date_unix": 1786665600,
-            "value": 3473735.629999999
+            "value": 3474000.629999999
           },
           {
             "date_unix": 1786752000,
-            "value": 2943300.049999999
+            "value": 2943553.049999999
           },
           {
             "date_unix": 1786838400,
-            "value": 2930751.6
+            "value": 2931002.6
           },
           {
             "date_unix": 1786924800,
-            "value": 3968720.11
+            "value": 3968769.11
           },
           {
             "date_unix": 1787011200,
-            "value": 3544165.29
+            "value": 3544202.29
           },
           {
             "date_unix": 1787097600,
-            "value": 5445197.499999999
+            "value": 5445289.499999999
           },
           {
             "date_unix": 1787184000,
-            "value": 4506580.149999999
+            "value": 4506705.149999999
           },
           {
             "date_unix": 1787270400,
-            "value": 4758072.260000001
+            "value": 4758282.260000001
           },
           {
             "date_unix": 1787356800,
-            "value": 4444762.349999999
+            "value": 4444860.349999999
           },
           {
             "date_unix": 1787443200,
-            "value": 4583291.31
+            "value": 4583527.31
           },
           {
             "date_unix": 1787529600,
-            "value": 5053973.06
+            "value": 5054082.06
           },
           {
             "date_unix": 1787616000,
-            "value": 5114178.500000001
+            "value": 5114208.500000001
           },
           {
             "date_unix": 1787702400,
-            "value": 5678931.529999998
+            "value": 5679109.529999998
           },
           {
             "date_unix": 1787788800,
-            "value": 6715946.769999999
+            "value": 6716513.769999999
           },
           {
             "date_unix": 1787875200,
-            "value": 5822740.110000002
+            "value": 5822755.110000002
           },
           {
             "date_unix": 1787961600,
-            "value": 4495718.5600000005
+            "value": 4495762.5600000005
           },
           {
             "date_unix": 1788048000,
-            "value": 3961685.49
+            "value": 3961814.49
           },
           {
             "date_unix": 1788134400,
-            "value": 4581164.030000002
+            "value": 4581239.030000002
           },
           {
             "date_unix": 1788220800,
-            "value": 4481541.2299999995
+            "value": 4481828.2299999995
           },
           {
             "date_unix": 1788307200,
-            "value": 3558887.3200000008
+            "value": 3558940.3200000008
           },
           {
             "date_unix": 1788393600,
-            "value": 3494314.4499999997
+            "value": 3494563.4499999997
           },
           {
             "date_unix": 1788480000,
-            "value": 3116304.2399999993
+            "value": 3116414.2399999993
           },
           {
             "date_unix": 1788566400,
-            "value": 2625075.71
+            "value": 2625659.71
           },
           {
             "date_unix": 1788652800,
-            "value": 4690672.499999999
+            "value": 4691086.499999999
           },
           {
             "date_unix": 1788739200,
-            "value": 5239204.5
+            "value": 5239366.5
           },
           {
             "date_unix": 1788825600,
-            "value": 5406987.26
+            "value": 5407094.359999999
           },
           {
             "date_unix": 1788912000,
-            "value": 5490994.570000001
+            "value": 5491014.570000001
           },
           {
             "date_unix": 1788998400,
-            "value": 4636935.689999998
+            "value": 4636972.689999998
           },
           {
             "date_unix": 1789084800,
-            "value": 5960344.96
+            "value": 5960407.96
           },
           {
             "date_unix": 1789171200,
-            "value": 4308630.200000001
+            "value": 4308682.200000001
           },
           {
             "date_unix": 1789257600,
-            "value": 4435063.919999998
+            "value": 4435102.919999998
           },
           {
             "date_unix": 1789344000,
-            "value": 4427670.729999998
+            "value": 4427692.729999998
           },
           {
             "date_unix": 1789430400,
-            "value": 4664072.4799999995
+            "value": 4664723.4799999995
           },
           {
             "date_unix": 1789516800,
-            "value": 4614710.81
+            "value": 4615304.81
           },
           {
             "date_unix": 1789603200,
-            "value": 5308380.709999997
+            "value": 5308889.709999997
           },
           {
             "date_unix": 1789689600,
-            "value": 6034535.3999999985
+            "value": 6035061.3999999985
           },
           {
             "date_unix": 1789776000,
-            "value": 4433976.539999999
+            "value": 4434540.539999999
           },
           {
             "date_unix": 1789862400,
-            "value": 5027430.259999998
+            "value": 5027860.259999998
           },
           {
             "date_unix": 1789948800,
-            "value": 6988603.279999999
+            "value": 6988990.279999999
           },
           {
             "date_unix": 1790035200,
-            "value": 6017997.549999997
+            "value": 6018492.549999997
           },
           {
             "date_unix": 1790121600,
-            "value": 5510731.370000001
+            "value": 5511448.370000001
           },
           {
             "date_unix": 1790208000,
-            "value": 5561064.379999996
+            "value": 5561183.379999996
           },
           {
             "date_unix": 1790294400,
-            "value": 5646305.269999999
+            "value": 5646493.269999999
           },
           {
             "date_unix": 1790380800,
-            "value": 6996296.49
+            "value": 6996434.49
           },
           {
             "date_unix": 1790467200,
-            "value": 5467776.689999998
+            "value": 5468037.689999998
           },
           {
             "date_unix": 1790553600,
-            "value": 6210145.389999999
+            "value": 6210545.389999999
           },
           {
             "date_unix": 1790640000,
-            "value": 6327896.679999998
+            "value": 6328084.679999998
           },
           {
             "date_unix": 1790726400,
-            "value": 6326239.24
+            "value": 6326659.24
           },
           {
             "date_unix": 1790812800,
-            "value": 6636762.35
+            "value": 6636964.35
           },
           {
             "date_unix": 1790899200,
-            "value": 7023855.560000001
+            "value": 7024358.560000001
           },
           {
             "date_unix": 1790985600,
-            "value": 5558980.369999999
+            "value": 5559563.369999999
           },
           {
             "date_unix": 1791072000,
-            "value": 6390757.309999999
+            "value": 6391093.309999999
           },
           {
             "date_unix": 1791158400,
-            "value": 7054501.249999999
+            "value": 7054717.249999999
           },
           {
             "date_unix": 1791244800,
-            "value": 6250342.989999998
+            "value": 6250602.989999998
           },
           {
             "date_unix": 1791331200,
-            "value": 5682203.559999998
+            "value": 5683477.559999998
           },
           {
             "date_unix": 1791417600,
-            "value": 5567981.100000001
+            "value": 5568269.100000001
           },
           {
             "date_unix": 1791504000,
-            "value": 5365631.019999996
+            "value": 5365883.019999996
           },
           {
             "date_unix": 1791590400,
-            "value": 4663767.93
+            "value": 4664352.93
           },
           {
             "date_unix": 1791676800,
-            "value": 4222848.62
+            "value": 4223078.62
           },
           {
             "date_unix": 1791763200,
-            "value": 4704958.4799999995
+            "value": 4705266.4799999995
           },
           {
             "date_unix": 1791849600,
-            "value": 4415712.489999998
+            "value": 4416109.489999998
           },
           {
             "date_unix": 1791936000,
-            "value": 4367136.879999999
+            "value": 4367460.879999999
           },
           {
             "date_unix": 1792022400,
-            "value": 5260930.219999998
+            "value": 5261358.219999998
           },
           {
             "date_unix": 1792108800,
-            "value": 5369980.27
+            "value": 5370152.27
           },
           {
             "date_unix": 1792195200,
-            "value": 3960066.6699999995
+            "value": 3960521.6699999995
           },
           {
             "date_unix": 1792281600,
-            "value": 4047709.2499999995
+            "value": 4047983.2499999995
           },
           {
             "date_unix": 1792368000,
-            "value": 5173725.310000002
+            "value": 5175497.310000002
           },
           {
             "date_unix": 1792454400,
-            "value": 5905335.5
+            "value": 5905979.5
           },
           {
             "date_unix": 1792540800,
-            "value": 4723707.24
+            "value": 4724099.24
           },
           {
             "date_unix": 1792627200,
-            "value": 4285931.869999999
+            "value": 4286424.869999999
           },
           {
             "date_unix": 1792713600,
-            "value": 4143644.6700000004
+            "value": 4144291.6700000004
           },
           {
             "date_unix": 1792800000,
-            "value": 3733403.38
+            "value": 3733969.38
           },
           {
             "date_unix": 1792886400,
-            "value": 3566497.9999999986
+            "value": 3566952.9999999986
           },
           {
             "date_unix": 1792972800,
-            "value": 4728631.789999997
+            "value": 4729215.789999997
           },
           {
             "date_unix": 1793059200,
-            "value": 4155895.21
+            "value": 4156295.21
           },
           {
             "date_unix": 1793145600,
-            "value": 3993447.7899999996
+            "value": 3994196.8399999994
           },
           {
             "date_unix": 1793232000,
-            "value": 4025479.5399999996
+            "value": 4026053.5399999996
           },
           {
             "date_unix": 1793318400,
-            "value": 4206832.600000001
+            "value": 4207583.600000001
           },
           {
             "date_unix": 1793404800,
-            "value": 2915540.81
+            "value": 2916586.81
           },
           {
             "date_unix": 1793491200,
-            "value": 3239636.609999999
+            "value": 3240158.609999999
           },
           {
             "date_unix": 1793577600,
-            "value": 3810861.9199999995
+            "value": 3811516.9199999995
           },
           {
             "date_unix": 1793664000,
-            "value": 4439947.6000000015
+            "value": 4440949.6000000015
           },
           {
             "date_unix": 1793750400,
-            "value": 4011940.199999999
+            "value": 4012418.199999999
           },
           {
             "date_unix": 1793836800,
-            "value": 3575191.340000001
+            "value": 3575395.340000001
           },
           {
             "date_unix": 1793923200,
-            "value": 3329676.5199999996
+            "value": 3329734.5199999996
           },
           {
             "date_unix": 1794009600,
-            "value": 2628981.820000001
+            "value": 2629067.820000001
           },
           {
             "date_unix": 1794096000,
-            "value": 2812646.21
+            "value": 2812698.21
           },
           {
             "date_unix": 1794182400,
-            "value": 3135995.849999999
+            "value": 3136055.849999999
           },
           {
             "date_unix": 1794268800,
-            "value": 2865800.88
+            "value": 2865868.88
           },
           {
             "date_unix": 1794355200,
-            "value": 3770404.040000001
+            "value": 3770436.040000001
           },
           {
             "date_unix": 1794441600,
-            "value": 3003351.9799999977
+            "value": 3003581.9799999977
           },
           {
             "date_unix": 1794528000,
-            "value": 3390452.669999999
+            "value": 3390494.669999999
           },
           {
             "date_unix": 1794614400,
-            "value": 2766282.089999999
+            "value": 2766325.089999999
           },
           {
             "date_unix": 1794700800,
-            "value": 2533276.0100000002
+            "value": 2533301.0100000002
           },
           {
             "date_unix": 1794787200,
-            "value": 3015995.5100000002
+            "value": 3016043.5100000002
           },
           {
             "date_unix": 1794873600,
-            "value": 2990890.4199999995
+            "value": 2990916.4199999995
           },
           {
             "date_unix": 1794960000,
-            "value": 3744618.6799999983
+            "value": 3744656.6799999983
           },
           {
             "date_unix": 1795046400,
-            "value": 3072765.8499999996
+            "value": 3072869.8499999996
           },
           {
             "date_unix": 1795132800,
-            "value": 2906244.400000001
+            "value": 2906293.400000001
           },
           {
             "date_unix": 1795219200,
-            "value": 2640904.4899999993
+            "value": 2640940.4899999993
           },
           {
             "date_unix": 1795305600,
-            "value": 2143180.5700000008
+            "value": 2143213.5700000008
           },
           {
             "date_unix": 1795392000,
-            "value": 3395545.4799999986
+            "value": 3395603.4799999986
           },
           {
             "date_unix": 1795478400,
-            "value": 2720919.789999999
+            "value": 2720937.789999999
           },
           {
             "date_unix": 1795564800,
-            "value": 2822832.879999998
+            "value": 2822909.879999998
           },
           {
             "date_unix": 1795651200,
-            "value": 2432024.4000000004
+            "value": 2432084.4000000004
           },
           {
             "date_unix": 1795737600,
-            "value": 2389496.9099999997
+            "value": 2389562.9099999997
           },
           {
             "date_unix": 1795824000,
-            "value": 1953657.2700000005
+            "value": 1953814.2700000005
           },
           {
             "date_unix": 1795910400,
-            "value": 2055176.3100000003
+            "value": 2055367.3100000003
           },
           {
             "date_unix": 1795996800,
-            "value": 2750831.4500000007
+            "value": 2750872.4500000007
           },
           {
             "date_unix": 1796083200,
-            "value": 2725146.890000001
+            "value": 2725177.890000001
           },
           {
             "date_unix": 1796169600,
-            "value": 2543931.5500000007
+            "value": 2544131.5500000007
           },
           {
             "date_unix": 1796256000,
-            "value": 3894419.01
+            "value": 3894458.01
           },
           {
             "date_unix": 1796342400,
-            "value": 2929031.8799999994
+            "value": 2929209.8799999994
           },
           {
             "date_unix": 1796428800,
-            "value": 2732497.3800000004
+            "value": 2732679.3800000004
           },
           {
             "date_unix": 1796515200,
-            "value": 2280170.87
+            "value": 2280229.87
           },
           {
             "date_unix": 1796601600,
-            "value": 2366271.98
+            "value": 2366302.98
           },
           {
             "date_unix": 1796688000,
@@ -12550,27 +12546,39 @@
           },
           {
             "date_unix": 1796774400,
-            "value": 2056663.8000000003
+            "value": 2080508.480000001
+          },
+          {
+            "date_unix": 1796860800,
+            "value": 2085003.1600000001
           }
         ]
       }
     },
     "outlook": {
       "rating": "Mixed",
-      "summary": "Solana's current outlook is mixed. Positive signals: the network is operational; recent slot times remain healthy. Risks to watch: DeFi TVL is down 8.2% over 7d; SOL is down 11.8% over 7d.",
+      "summary": "Solana's current outlook is mixed. Positive signals: the network is operational; recent slot times remain healthy. Risks to watch: DeFi TVL is down 9.9% over 7d; SOL is down 13.3% over 7d.",
       "positive_signals": [
         "the network is operational",
         "recent slot times remain healthy"
       ],
       "risks_to_watch": [
-        "DeFi TVL is down 8.2% over 7d",
-        "SOL is down 11.8% over 7d"
+        "DeFi TVL is down 9.9% over 7d",
+        "SOL is down 13.3% over 7d"
       ],
       "window": "7d",
       "method": "Deterministic synthesis using 7-day SOL price, DeFi TVL, and activity trends plus current network, validator, and Solana Status health signals; it is not investment advice."
     }
   },
-  "anomalies": [],
+  "anomalies": [
+    {
+      "severity": "warning",
+      "metric": "avg_tps",
+      "message": "TPS dropped 39.5% vs. recent baseline (1206 vs. ~1992)",
+      "value": 1206.21,
+      "baseline": 1992.36
+    }
+  ],
   "history_series": [
     {
       "generated_at_unix": 1786948274,
@@ -18486,6 +18494,47 @@
       },
       "supply": {
         "total_sol": 639013246.53
+      },
+      "active_wallets_sample": {
+        "unique_wallets_in_block": null
+      },
+      "daily_active_addresses": {
+        "value": null
+      }
+    },
+    {
+      "generated_at_unix": 1796896784,
+      "network_performance": {
+        "avg_tps": 1206.21,
+        "avg_slot_time_ms": 214.7
+      },
+      "validators": {
+        "delinquent_stake_pct": 0.053,
+        "active_count": 636
+      },
+      "defi": {
+        "tvl": {
+          "tvl_usd": 4204612198
+        },
+        "stablecoins": {
+          "total_stablecoin_supply_usd": 13136666070.79
+        },
+        "dex_volume": {
+          "dex_volume_24h_usd": 1244939418.38
+        },
+        "fees_and_rev": {
+          "chain_revenue_24h_usd": 2388349.8299999977
+        }
+      },
+      "market": {
+        "price": {
+          "price_usd": 59.64,
+          "market_cap_usd": 35422260443.537674,
+          "volume_24h_usd": 3979052711.8873186
+        }
+      },
+      "supply": {
+        "total_sol": 639013060.41
       },
       "active_wallets_sample": {
         "unique_wallets_in_block": null
