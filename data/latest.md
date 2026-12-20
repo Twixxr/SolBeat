@@ -1,10 +1,10 @@
 # Solana Ecosystem Report — SolBeat
 
-_Generated: 2026-12-20T20:45:41.484942+00:00 (UTC)_
+_Generated: 2026-12-20T23:53:23.284054+00:00 (UTC)_
 
 ## Current Solana Outlook
 
-**Constructive** — Solana's current outlook is constructive. Positive signals: the network is operational; recent slot times remain healthy; DeFi TVL is up 1.4% over 7d. No major network-health warning is present in the latest automated snapshot.
+**Constructive** — Solana's current outlook is constructive. Positive signals: the network is operational; recent slot times remain healthy; DeFi TVL is up 0.7% over 7d. No major network-health warning is present in the latest automated snapshot.
 
 ## Alerts
 
@@ -15,14 +15,14 @@ _Generated: 2026-12-20T20:45:41.484942+00:00 (UTC)_
 | Metric | Value |
 |---|---|
 | RPC health | ok |
-| Current slot | 483,939,375 |
-| Block height | 461,940,954 |
+| Current slot | 483,991,464 |
+| Block height | 461,993,034 |
 | Epoch | 1120 |
-| Epoch progress | 23.00% |
-| Current TPS | 2,192.77 |
-| Avg TPS | 1,964.29 |
-| Max / Min TPS | 3,045.45 / 1,286.45 |
-| Avg slot time | 216.7 ms |
+| Epoch progress | 35.06% |
+| Current TPS | 1,162.83 |
+| Avg TPS | 1,521.17 |
+| Max / Min TPS | 2,112.32 / 1,032.68 |
+| Avg slot time | 214.7 ms |
 
 ## Validator Status
 
@@ -45,22 +45,22 @@ _Generated: 2026-12-20T20:45:41.484942+00:00 (UTC)_
 
 ## SOL Supply
 
-- Total: 639,616,631 SOL
-- Circulating: 595,913,316 SOL
-- Non-circulating: 43,703,315 SOL
+- Total: 639,616,582 SOL
+- Circulating: 595,913,266 SOL
+- Non-circulating: 43,703,316 SOL
 
 ## Economic Indicators
 
 | Metric | Value |
 |---|---|
-| SOL price | $60 |
-| SOL 24h change | +0.73% |
-| SOL 24h volume | $1,726,407,212 |
-| SOL market cap | $35,938,613,299 |
-| Solana chain TVL | $4,060,875,805 |
-| TVL change (24h) | +0.80% |
-| TVL change (7d) | +1.41% |
-| Stablecoin supply on Solana | $12,442,842,075 |
+| SOL price | $59 |
+| SOL 24h change | -1.52% |
+| SOL 24h volume | $1,834,466,078 |
+| SOL market cap | $35,398,835,854 |
+| Solana chain TVL | $4,031,055,252 |
+| TVL change (24h) | +0.06% |
+| TVL change (7d) | +0.66% |
+| Stablecoin supply on Solana | $12,472,422,766 |
 | DEX volume (24h) | $855,186,005 |
 | Chain revenue / REV proxy (24h) | $2,071,845 |
 
