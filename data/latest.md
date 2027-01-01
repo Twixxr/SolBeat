@@ -1,6 +1,6 @@
 # Solana Ecosystem Report — SolBeat
 
-_Generated: 2027-01-01T02:42:51.676390+00:00 (UTC)_
+_Generated: 2027-01-01T10:14:21.897699+00:00 (UTC)_
 
 ## Current Solana Outlook
 
@@ -15,23 +15,23 @@ _Generated: 2027-01-01T02:42:51.676390+00:00 (UTC)_
 | Metric | Value |
 |---|---|
 | RPC health | ok |
-| Current slot | 488,430,708 |
-| Block height | 466,429,257 |
+| Current slot | 488,556,061 |
+| Block height | 466,554,549 |
 | Epoch | 1130 |
-| Epoch progress | 62.66% |
-| Current TPS | 1,753.08 |
-| Avg TPS | 1,955.63 |
-| Max / Min TPS | 2,317.03 / 1,670.73 |
-| Avg slot time | 216.1 ms |
+| Epoch progress | 91.68% |
+| Current TPS | 1,609.37 |
+| Avg TPS | 1,660.62 |
+| Max / Min TPS | 2,035.03 / 1,294.67 |
+| Avg slot time | 216.4 ms |
 
 ## Validator Status
 
 | Metric | Value |
 |---|---|
-| Active validators | 635 |
-| Delinquent validators | 58 |
-| Delinquent (% of active stake) | 0.08% |
-| Total active stake | 416,211,097 SOL |
+| Active validators | 637 |
+| Delinquent validators | 56 |
+| Delinquent (% of active stake) | 0.03% |
+| Total active stake | 416,386,182 SOL |
 | Validators controlling 33% of stake | 17 |
 
 ## Network Activity
@@ -45,24 +45,24 @@ _Generated: 2027-01-01T02:42:51.676390+00:00 (UTC)_
 
 ## SOL Supply
 
-- Total: 640,217,930 SOL
-- Circulating: 596,945,661 SOL
-- Non-circulating: 43,272,269 SOL
+- Total: 640,217,794 SOL
+- Circulating: 596,945,276 SOL
+- Non-circulating: 43,272,519 SOL
 
 ## Economic Indicators
 
 | Metric | Value |
 |---|---|
-| SOL price | $60 |
-| SOL 24h change | -2.07% |
-| SOL 24h volume | $2,795,395,097 |
-| SOL market cap | $35,800,711,250 |
-| Solana chain TVL | $4,065,553,664 |
-| TVL change (24h) | +4.57% |
-| TVL change (7d) | -0.74% |
-| Stablecoin supply on Solana | $12,418,212,502 |
+| SOL price | $61 |
+| SOL 24h change | -0.02% |
+| SOL 24h volume | $2,457,836,614 |
+| SOL market cap | $36,210,074,404 |
+| Solana chain TVL | $4,079,310,859 |
+| TVL change (24h) | +4.21% |
+| TVL change (7d) | -0.40% |
+| Stablecoin supply on Solana | $12,382,950,749 |
 | DEX volume (24h) | $1,329,046,989 |
-| Chain revenue / REV proxy (24h) | $2,460,586 |
+| Chain revenue / REV proxy (24h) | $2,460,565 |
 
 ## Ecosystem & Community Watchlist
 
