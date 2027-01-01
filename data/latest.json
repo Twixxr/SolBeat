@@ -1,164 +1,164 @@
 {
   "report": {
     "meta": {
-      "generated_at_utc": "2027-01-01T10:14:21.897699+00:00",
-      "generated_at_unix": 1798798461,
+      "generated_at_utc": "2027-01-01T18:12:18.896562+00:00",
+      "generated_at_unix": 1798827138,
       "generator": "SolBeat",
       "version": "1.1"
     },
     "network_performance": {
       "health": "ok",
-      "current_slot": 488556061,
-      "block_time_unix": 1798798464,
-      "epoch": 1130,
-      "slot_index": 396062,
+      "current_slot": 488688740,
+      "block_time_unix": 1798827140,
+      "epoch": 1131,
+      "slot_index": 96741,
       "slots_in_epoch": 432000,
-      "epoch_progress_pct": 91.68,
-      "block_height": 466554549,
-      "current_tps": 1609.37,
-      "avg_tps": 1660.62,
-      "max_tps": 2035.03,
-      "min_tps": 1294.67,
+      "epoch_progress_pct": 22.39,
+      "block_height": 466687209,
+      "current_tps": 2679.85,
+      "avg_tps": 2823.13,
+      "max_tps": 3667.57,
+      "min_tps": 2453.02,
       "samples_used": 30,
-      "avg_slot_time_ms": 216.4,
-      "collected_at_unix": 1798798465
+      "avg_slot_time_ms": 217.2,
+      "collected_at_unix": 1798827141
     },
     "validators": {
-      "active_count": 637,
-      "delinquent_count": 56,
-      "total_validator_count": 693,
-      "delinquent_pct_of_validators": 8.08,
-      "total_active_stake_sol": 416386182.36,
-      "total_delinquent_stake_sol": 142853.99,
-      "delinquent_stake_pct": 0.034,
+      "active_count": 636,
+      "delinquent_count": 58,
+      "total_validator_count": 694,
+      "delinquent_pct_of_validators": 8.36,
+      "total_active_stake_sol": 416474630.57,
+      "total_delinquent_stake_sol": 100113.15,
+      "delinquent_stake_pct": 0.024,
       "top_validators": [
         {
           "vote_pubkey": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
           "node_pubkey": "AgasPtDaFpC1b9Zuj2xG5CzppnnySEE6F59Yk9KszXzZ",
-          "activated_stake_sol": 17295941.51,
+          "activated_stake_sol": 17311812.17,
           "commission_pct": 7,
-          "last_vote": 488556053,
-          "root_slot": 488556053,
+          "last_vote": 488688735,
+          "root_slot": 488688735,
           "name": "Figment",
           "website": ""
         },
         {
           "vote_pubkey": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
           "node_pubkey": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
-          "activated_stake_sol": 16157163.5,
+          "activated_stake_sol": 16165151.85,
           "commission_pct": 0,
-          "last_vote": 488556050,
-          "root_slot": 488556050,
+          "last_vote": 488688735,
+          "root_slot": 488688735,
           "name": "Helius",
           "website": "https://helius.dev"
         },
         {
           "vote_pubkey": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g",
           "node_pubkey": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
-          "activated_stake_sol": 11533974.44,
+          "activated_stake_sol": 11608576.78,
           "commission_pct": 0,
-          "last_vote": 488556053,
-          "root_slot": 488556053,
+          "last_vote": 488688733,
+          "root_slot": 488688733,
           "name": "binance staking",
           "website": "https://www.binance.com"
         },
         {
           "vote_pubkey": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm",
           "node_pubkey": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
-          "activated_stake_sol": 10440317.14,
+          "activated_stake_sol": 10494489.36,
           "commission_pct": 10,
-          "last_vote": 488556053,
-          "root_slot": 488556053,
+          "last_vote": 488688735,
+          "root_slot": 488688735,
           "name": "Kraken 2",
           "website": "https://www.kraken.com/"
         },
         {
           "vote_pubkey": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
           "node_pubkey": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
-          "activated_stake_sol": 9892609.07,
+          "activated_stake_sol": 9924810.12,
           "commission_pct": 0,
-          "last_vote": 488556050,
-          "root_slot": 488556050,
+          "last_vote": 488688735,
+          "root_slot": 488688735,
           "name": "Bitwise Onchain Solutions",
           "website": "https://bitwiseinvestments.com"
         },
         {
           "vote_pubkey": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
           "node_pubkey": "E8fRwe9kbkZLYVMq218BAD5fuTqQQe2ukr97cDSwbNTE",
-          "activated_stake_sol": 9207545.88,
+          "activated_stake_sol": 9232012.26,
           "commission_pct": 7,
-          "last_vote": 488556053,
-          "root_slot": 488556053,
+          "last_vote": 488688735,
+          "root_slot": 488688735,
           "name": "Ledger by Figment",
           "website": "https://www.ledger.com/staking"
         },
         {
           "vote_pubkey": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
           "node_pubkey": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
-          "activated_stake_sol": 8909569.97,
+          "activated_stake_sol": 9033636.86,
           "commission_pct": 5,
-          "last_vote": 488556053,
-          "root_slot": 488556053,
+          "last_vote": 488688735,
+          "root_slot": 488688735,
           "name": "Jupiter",
           "website": "https://jup.ag"
         },
         {
           "vote_pubkey": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
           "node_pubkey": "EverP5wPy5vUadUm9FFrw8LQJFMjNXnqvYuvzeFzTLDT",
-          "activated_stake_sol": 8202424.14,
+          "activated_stake_sol": 8217889.0,
           "commission_pct": 7,
-          "last_vote": 488556053,
-          "root_slot": 488556053,
+          "last_vote": 488688735,
+          "root_slot": 488688735,
           "name": "Everstake",
           "website": "https://everstake.com"
         },
         {
           "vote_pubkey": "DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a",
           "node_pubkey": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
-          "activated_stake_sol": 6957717.9,
+          "activated_stake_sol": 6958562.74,
           "commission_pct": 0,
-          "last_vote": 488556053,
-          "root_slot": 488556053,
+          "last_vote": 488688735,
+          "root_slot": 488688735,
           "name": "Staking Facilities \ud83d\udd25",
           "website": "https://stakingfacilities.com"
         },
         {
           "vote_pubkey": "DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m",
           "node_pubkey": "5pPRHniefFjkiaArbGX3Y8NUysJmQ9tMZg3FrFGwHzSm",
-          "activated_stake_sol": 6614212.51,
+          "activated_stake_sol": 6619966.21,
           "commission_pct": 5,
-          "last_vote": 488556053,
-          "root_slot": 488556053,
+          "last_vote": 488688735,
+          "root_slot": 488688735,
           "name": "Kiln1",
           "website": "https://kiln.fi"
         },
         {
           "vote_pubkey": "GHViLgbrJdZDPb6sphRbeuPNM9cmjsFuGWzrTF1sKF5n",
           "node_pubkey": "5Cchr1XGEg7dbBXByV5NY2ad8jfxAM7HA3x8D56rq9Ux",
-          "activated_stake_sol": 6335823.07,
+          "activated_stake_sol": 6344638.41,
           "commission_pct": 10,
-          "last_vote": 488556053,
-          "root_slot": 488556053,
+          "last_vote": 488688733,
+          "root_slot": 488688733,
           "name": "Upbit Staking",
           "website": "https://upbit.com/staking"
         },
         {
           "vote_pubkey": "CvSb7wdQAFpHuSpTYTJnX5SYH4hCfQ9VuGnqrKaKwycB",
           "node_pubkey": "9eGrDohdNTAo61DRHyfMuqKWXqYnA3i254Wiszxe8FoY",
-          "activated_stake_sol": 5048790.64,
+          "activated_stake_sol": 5049611.43,
           "commission_pct": 5,
-          "last_vote": 488556053,
-          "root_slot": 488556053,
+          "last_vote": 488688735,
+          "root_slot": 488688735,
           "name": "Galaxy",
           "website": "https://galaxy.com/staking"
         },
         {
           "vote_pubkey": "2tucttroqFNXsrYeMBQ8LfzKNfgwT2rHBzAF6RzbbHEp",
           "node_pubkey": "Fc6NNdS2j3EmrWbU6Uqt6wsKB5ef72NjaWfNxKYbULGD",
-          "activated_stake_sol": 4894465.5,
+          "activated_stake_sol": 4964845.68,
           "commission_pct": 5,
-          "last_vote": 488556053,
-          "root_slot": 488556053,
+          "last_vote": 488688733,
+          "root_slot": 488688733,
           "name": "OKX Earn",
           "website": "https://www.okx.com"
         },
@@ -167,68 +167,68 @@
           "node_pubkey": "9jxgosAfHgHzwnxsHw4RAZYaLVokMbnYtmiZBreynGFP",
           "activated_stake_sol": 4477329.99,
           "commission_pct": 100,
-          "last_vote": 488556053,
-          "root_slot": 488556053,
+          "last_vote": 488688735,
+          "root_slot": 488688735,
           "name": null,
           "website": null
         },
         {
           "vote_pubkey": "HimWQUK61d9wxhw7EYu9jUje7xQiDs4jKexaTSvuCmXE",
           "node_pubkey": "9rkJMARqK6VBkcxGfKBAwnA44gPAfGxPbPsfsggFNDSQ",
-          "activated_stake_sol": 4427685.18,
+          "activated_stake_sol": 4428268.2,
           "commission_pct": 8,
-          "last_vote": 488556051,
-          "root_slot": 488556051,
+          "last_vote": 488688731,
+          "root_slot": 488688731,
           "name": null,
           "website": null
         },
         {
           "vote_pubkey": "FKsC411dik9ktS6xPADxs4Fk2SCENvAiuccQHLAPndvk",
           "node_pubkey": "GnC339vkyXRm1jRX69dt9mapPPu2LbzXfSDoxc91qta6",
-          "activated_stake_sol": 4192638.8,
+          "activated_stake_sol": 4193202.87,
           "commission_pct": 7,
-          "last_vote": 488556053,
-          "root_slot": 488556053,
+          "last_vote": 488688735,
+          "root_slot": 488688735,
           "name": "P2P.org",
           "website": "https://p2p.org"
         },
         {
           "vote_pubkey": "3ZYJxzCeweSoh2Jj7oCgencFs9y27iKmXJeqYapje1cj",
           "node_pubkey": "EkvdKhULbMFqjKBKotAzGi3kwMvMpYNDKJXXQQmi6C1f",
-          "activated_stake_sol": 4047965.82,
+          "activated_stake_sol": 4057248.35,
           "commission_pct": 100,
-          "last_vote": 488556053,
-          "root_slot": 488556053,
+          "last_vote": 488688735,
+          "root_slot": 488688735,
           "name": null,
           "website": null
         },
         {
           "vote_pubkey": "EcEowA4GKDsdVBF9PNAZa6c9M4WgYG8y4GnpZSUaqioS",
           "node_pubkey": "5ZqveVffQPiUbkjBg4KD9kib1MKHLqiFno4ke9jSq9qk",
-          "activated_stake_sol": 4032939.77,
+          "activated_stake_sol": 4043295.12,
           "commission_pct": 100,
-          "last_vote": 488556053,
-          "root_slot": 488556053,
+          "last_vote": 488688735,
+          "root_slot": 488688735,
           "name": null,
           "website": null
         },
         {
           "vote_pubkey": "G9x1mqewTeVnXLmv3FamYD5tq1AdS395RHH3MLQPj6TY",
           "node_pubkey": "BtsmiEEvnSuUnKxqXj2PZRYpPJAc7C34mGz8gtJ1DAaH",
-          "activated_stake_sol": 4027847.59,
+          "activated_stake_sol": 4020681.17,
           "commission_pct": 100,
-          "last_vote": 488556053,
-          "root_slot": 488556053,
+          "last_vote": 488688735,
+          "root_slot": 488688735,
           "name": null,
           "website": null
         },
         {
           "vote_pubkey": "AZoCYB4VgoM9DR9f1ZFcBn8xPSbtbqoxZnKJR7tkvEoX",
           "node_pubkey": "FBKFWadXZJahGtFitAsBvbqh5968gLY7dMBBJUoUjeNi",
-          "activated_stake_sol": 3995078.94,
+          "activated_stake_sol": 4016978.99,
           "commission_pct": 100,
-          "last_vote": 488556053,
-          "root_slot": 488556053,
+          "last_vote": 488688735,
+          "root_slot": 488688735,
           "name": null,
           "website": null
         }
@@ -238,9 +238,9 @@
       }
     },
     "supply": {
-      "total_sol": 640217794.29,
-      "circulating_sol": 596945275.64,
-      "non_circulating_sol": 43272518.65
+      "total_sol": 640278162.11,
+      "circulating_sol": 597000167.89,
+      "non_circulating_sol": 43277994.22
     },
     "active_wallets_sample": {
       "_errors": [
@@ -259,201 +259,201 @@
     },
     "defi": {
       "tvl": {
-        "tvl_usd": 4079310859,
+        "tvl_usd": 4100913717,
         "as_of_unix": 1798761600,
-        "tvl_change_pct_24h": 4.21,
-        "tvl_change_pct_7d": -0.4
+        "tvl_change_pct_24h": 4.76,
+        "tvl_change_pct_7d": 0.13
       },
       "stablecoins": {
-        "total_stablecoin_supply_usd": 12382950749.06,
+        "total_stablecoin_supply_usd": 12396220012.21,
         "breakdown": {
-          "peggedUSD": 12274247764.883352,
-          "peggedEUR": 102390453.44357562,
-          "peggedJPY": 40.08501391558211,
-          "peggedCHF": 1127064.1332126013,
-          "peggedAUD": 258449.21750508473,
-          "peggedSGD": 34301.43551540513,
-          "peggedGBP": 440529.02004304796,
+          "peggedUSD": 12287444987.035519,
+          "peggedEUR": 102488134.86348526,
+          "peggedJPY": 40.7095819275614,
+          "peggedCHF": 1127082.2384496978,
+          "peggedAUD": 258427.13527282086,
+          "peggedSGD": 34320.12122687349,
+          "peggedGBP": 441511.5018340327,
           "peggedTRY": 155558.05164544532,
-          "peggedCAD": 72155.34366471226,
-          "peggedKRW": 0.6965703370088091,
+          "peggedCAD": 72196.28815642835,
+          "peggedKRW": 0.6966275977062635,
           "peggedCOP": 4329.533551693416,
           "peggedMXN": 490666.7860526922,
-          "peggedREAL": 127103.0531868216,
-          "peggedZAR": 3394876.0544003975,
-          "peggedNGN": 37942.236804358465,
-          "peggedMYR": 169515.08250860078
+          "peggedREAL": 113944.37488654004,
+          "peggedZAR": 3382650.153852499,
+          "peggedNGN": 37950.79896983985,
+          "peggedMYR": 168211.92351079278
         }
       },
       "dex_volume": {
-        "dex_volume_24h_usd": 1329046989.06,
-        "dex_volume_change_pct_24h": 6.33,
+        "dex_volume_24h_usd": 1376495948.06,
+        "dex_volume_change_pct_24h": 10.13,
         "top_dexs_by_volume": [
           {
-            "name": "Orca DEX",
-            "volume_24h_usd": 158268519
+            "name": "BisonFi",
+            "volume_24h_usd": 150900194
           },
           {
             "name": "Raydium AMM",
-            "volume_24h_usd": 138086298
-          },
-          {
-            "name": "BisonFi",
-            "volume_24h_usd": 131804719
-          },
-          {
-            "name": "Manifest Trade",
-            "volume_24h_usd": 122363556
+            "volume_24h_usd": 135740763
           },
           {
             "name": "PumpSwap",
             "volume_24h_usd": 121000051
           },
           {
-            "name": "pump.fun",
-            "volume_24h_usd": 101110386
-          },
-          {
             "name": "Meteora DLMM",
-            "volume_24h_usd": 99229428
+            "volume_24h_usd": 113588870
           },
           {
-            "name": "Scorch",
-            "volume_24h_usd": 74453128
+            "name": "Orca DEX",
+            "volume_24h_usd": 105648663
           },
           {
-            "name": "Deriverse",
-            "volume_24h_usd": 65443493
+            "name": "Manifest Trade",
+            "volume_24h_usd": 101222038
+          },
+          {
+            "name": "pump.fun",
+            "volume_24h_usd": 93067299
           },
           {
             "name": "Jupiterz",
-            "volume_24h_usd": 61128253
+            "volume_24h_usd": 84457681
+          },
+          {
+            "name": "Scorch",
+            "volume_24h_usd": 72504040
+          },
+          {
+            "name": "Deriverse",
+            "volume_24h_usd": 56498827
           }
         ]
       },
       "fees_and_rev": {
-        "chain_revenue_24h_usd": 2460565.07,
-        "chain_revenue_change_pct_24h": -1.36
+        "chain_revenue_24h_usd": 2596308.0100000007,
+        "chain_revenue_change_pct_24h": 2.1
       },
       "top_protocols": {
         "protocols": [
           {
             "name": "Jupiter Lend",
             "category": "Lending",
-            "tvl_usd": 928107650.87,
-            "change_1d_pct": 26.59180366640237,
+            "tvl_usd": 933859285.18,
+            "change_1d_pct": -0.4940869742988667,
             "url": "https://jup.ag/?ref=f6y1ryr2snn3",
-            "pct_of_solana_tvl": 9.82
+            "pct_of_solana_tvl": 9.83
           },
           {
             "name": "Kamino Lend",
             "category": "Lending",
-            "tvl_usd": 857365104.66,
-            "change_1d_pct": -0.1692758329212296,
+            "tvl_usd": 860015594.03,
+            "change_1d_pct": -0.18636382950941766,
             "url": "https://kamino.com/",
-            "pct_of_solana_tvl": 9.07
+            "pct_of_solana_tvl": 9.05
           },
           {
             "name": "Sanctum Validator LSTs",
             "category": "Liquid Staking",
-            "tvl_usd": 765173919.43,
-            "change_1d_pct": -1.054490517945922,
+            "tvl_usd": 770666834.55,
+            "change_1d_pct": 2.4050411027976963,
             "url": "https://www.sanctum.so",
-            "pct_of_solana_tvl": 8.09
+            "pct_of_solana_tvl": 8.11
           },
           {
             "name": "Raydium AMM",
             "category": "Dexs",
-            "tvl_usd": 675066358.51,
-            "change_1d_pct": -1.8240520831798648,
+            "tvl_usd": 680728871.57,
+            "change_1d_pct": -2.4155292787095988,
             "url": "https://raydium.io",
-            "pct_of_solana_tvl": 7.14
+            "pct_of_solana_tvl": 7.16
           },
           {
             "name": "Jito Liquid Staking",
             "category": "Liquid Staking",
-            "tvl_usd": 585324106.56,
-            "change_1d_pct": -0.8547829431821299,
+            "tvl_usd": 588729221.34,
+            "change_1d_pct": 1.6202973581055602,
             "url": "https://jito.network",
-            "pct_of_solana_tvl": 6.19
+            "pct_of_solana_tvl": 6.2
           },
           {
             "name": "Jupiter Perpetual Exchange",
             "category": "Derivatives",
-            "tvl_usd": 554297761.64,
-            "change_1d_pct": -1.5281032016833649,
+            "tvl_usd": 559132950.0,
+            "change_1d_pct": 0.2693876987203083,
             "url": "https://jup.ag/?ref=f6y1ryr2snn3",
-            "pct_of_solana_tvl": 5.86
+            "pct_of_solana_tvl": 5.88
           },
           {
             "name": "Binance Staked SOL",
             "category": "Liquid Staking",
-            "tvl_usd": 529805623.06,
-            "change_1d_pct": -0.997342636233256,
+            "tvl_usd": 534951239.88,
+            "change_1d_pct": 3.3390743647454713,
             "url": "https://www.binance.com/en/solana-staking",
-            "pct_of_solana_tvl": 5.6
+            "pct_of_solana_tvl": 5.63
           },
           {
             "name": "Sentora Curator",
             "category": "Risk Curators",
-            "tvl_usd": 359602904.58,
-            "change_1d_pct": -0.16288191970549804,
+            "tvl_usd": 358724177.42,
+            "change_1d_pct": 0.030798832922030783,
             "url": "https://sentora.com/",
-            "pct_of_solana_tvl": 3.8
+            "pct_of_solana_tvl": 3.78
           },
           {
             "name": "CCIP",
             "category": "Bridge",
-            "tvl_usd": 318661135.17,
-            "change_1d_pct": -0.38565081189372563,
+            "tvl_usd": 318693272.41,
+            "change_1d_pct": 0.2033632041298148,
             "url": "https://chain.link/cross-chain",
-            "pct_of_solana_tvl": 3.37
+            "pct_of_solana_tvl": 3.35
           },
           {
             "name": "Jupiter Staked SOL",
             "category": "Liquid Staking",
-            "tvl_usd": 289039500.64,
-            "change_1d_pct": -1.2095020813510189,
+            "tvl_usd": 290899217.8,
+            "change_1d_pct": 1.7650421726495011,
             "url": "https://jup.ag/?ref=f6y1ryr2snn3",
             "pct_of_solana_tvl": 3.06
           },
           {
             "name": "Huma",
             "category": "RWA",
-            "tvl_usd": 279167159.53,
-            "change_1d_pct": 0.5010315557102132,
+            "tvl_usd": 278444752.09,
+            "change_1d_pct": -0.10147743981139001,
             "url": "https://app.huma.finance",
-            "pct_of_solana_tvl": 2.95
+            "pct_of_solana_tvl": 2.93
           },
           {
             "name": "PumpSwap",
             "category": "Dexs",
-            "tvl_usd": 217042515.61,
-            "change_1d_pct": 0.24921840203333545,
+            "tvl_usd": 214377903.89,
+            "change_1d_pct": -0.7198679247014326,
             "url": "https://swap.pump.fun",
-            "pct_of_solana_tvl": 2.3
+            "pct_of_solana_tvl": 2.26
           },
           {
             "name": "Orca DEX",
             "category": "Dexs",
-            "tvl_usd": 196853688.93,
-            "change_1d_pct": -0.6113001599344017,
+            "tvl_usd": 198203329.25,
+            "change_1d_pct": 0.25404158457583037,
             "url": "https://www.orca.so",
-            "pct_of_solana_tvl": 2.08
+            "pct_of_solana_tvl": 2.09
           },
           {
             "name": "Solstice",
             "category": "Basis Trading",
-            "tvl_usd": 185090168.86,
-            "change_1d_pct": -0.00822755948303211,
+            "tvl_usd": 185094991.42,
+            "change_1d_pct": -0.018464086707481897,
             "url": "https://solstice.finance/",
-            "pct_of_solana_tvl": 1.96
+            "pct_of_solana_tvl": 1.95
           },
           {
             "name": "Marinade Native",
             "category": "Staking Pool",
-            "tvl_usd": 147097494.49,
-            "change_1d_pct": -1.548638752463134,
+            "tvl_usd": 148234522.3,
+            "change_1d_pct": 0.3251893412067801,
             "url": "https://app.marinade.finance/",
             "pct_of_solana_tvl": 1.56
           }
@@ -462,227 +462,227 @@
         "categories": [
           {
             "category": "Liquid Staking",
-            "tvl_usd": 3261894769.24,
-            "pct_of_solana_tvl": 34.51
+            "tvl_usd": 3285647341.09,
+            "pct_of_solana_tvl": 34.58
           },
           {
             "category": "Lending",
-            "tvl_usd": 1936691524.97,
-            "pct_of_solana_tvl": 20.49
+            "tvl_usd": 1946539726.88,
+            "pct_of_solana_tvl": 20.48
           },
           {
             "category": "Dexs",
-            "tvl_usd": 1488885650.57,
-            "pct_of_solana_tvl": 15.75
+            "tvl_usd": 1495651625.08,
+            "pct_of_solana_tvl": 15.74
           },
           {
             "category": "Derivatives",
-            "tvl_usd": 613046632.48,
-            "pct_of_solana_tvl": 6.49
+            "tvl_usd": 617971591.57,
+            "pct_of_solana_tvl": 6.5
           },
           {
             "category": "Bridge",
-            "tvl_usd": 482070060.25,
-            "pct_of_solana_tvl": 5.1
+            "tvl_usd": 485274260.32,
+            "pct_of_solana_tvl": 5.11
           },
           {
             "category": "Risk Curators",
-            "tvl_usd": 480407760.0,
-            "pct_of_solana_tvl": 5.08
+            "tvl_usd": 478357844.28,
+            "pct_of_solana_tvl": 5.03
           },
           {
             "category": "RWA",
-            "tvl_usd": 316120877.52,
-            "pct_of_solana_tvl": 3.34
+            "tvl_usd": 315398124.9,
+            "pct_of_solana_tvl": 3.32
           },
           {
             "category": "Staking Pool",
-            "tvl_usd": 257542268.93,
-            "pct_of_solana_tvl": 2.72
+            "tvl_usd": 259620479.14,
+            "pct_of_solana_tvl": 2.73
           },
           {
             "category": "Basis Trading",
-            "tvl_usd": 202518999.47,
-            "pct_of_solana_tvl": 2.14
+            "tvl_usd": 202448640.54,
+            "pct_of_solana_tvl": 2.13
           },
           {
             "category": "Yield",
-            "tvl_usd": 113283783.39,
-            "pct_of_solana_tvl": 1.2
+            "tvl_usd": 113502964.15,
+            "pct_of_solana_tvl": 1.19
           },
           {
             "category": "Onchain Capital Allocator",
-            "tvl_usd": 58254706.08,
+            "tvl_usd": 58442172.88,
             "pct_of_solana_tvl": 0.62
           },
           {
             "category": "Yield Aggregator",
-            "tvl_usd": 56839914.08,
+            "tvl_usd": 57022871.72,
             "pct_of_solana_tvl": 0.6
           },
           {
             "category": "Liquidity Manager",
-            "tvl_usd": 53205356.7,
+            "tvl_usd": 53228352.28,
             "pct_of_solana_tvl": 0.56
           },
           {
             "category": "Stablecoin Issuer",
-            "tvl_usd": 51264079.44,
+            "tvl_usd": 51188999.84,
             "pct_of_solana_tvl": 0.54
           },
           {
             "category": "Restaking",
-            "tvl_usd": 16833943.86,
+            "tvl_usd": 16943882.16,
             "pct_of_solana_tvl": 0.18
           },
           {
             "category": "Dual-Token Stablecoin",
-            "tvl_usd": 13862475.37,
+            "tvl_usd": 13945586.8,
             "pct_of_solana_tvl": 0.15
           },
           {
             "category": "Liquid Restaking",
-            "tvl_usd": 13036773.87,
+            "tvl_usd": 13122535.5,
             "pct_of_solana_tvl": 0.14
           },
           {
             "category": "Canonical Bridge",
-            "tvl_usd": 7867664.16,
-            "pct_of_solana_tvl": 0.08
+            "tvl_usd": 8283502.14,
+            "pct_of_solana_tvl": 0.09
           },
           {
             "category": "Payments",
-            "tvl_usd": 6076212.38,
-            "pct_of_solana_tvl": 0.06
+            "tvl_usd": 6186848.16,
+            "pct_of_solana_tvl": 0.07
           },
           {
             "category": "Governance Incentives",
-            "tvl_usd": 5816952.25,
+            "tvl_usd": 5872394.87,
             "pct_of_solana_tvl": 0.06
           },
           {
             "category": "Indexes",
-            "tvl_usd": 2438077.49,
+            "tvl_usd": 2474351.52,
             "pct_of_solana_tvl": 0.03
           },
           {
             "category": "Prediction Market",
-            "tvl_usd": 2408364.0,
+            "tvl_usd": 2421996.58,
             "pct_of_solana_tvl": 0.03
           },
           {
             "category": "Reserve Currency",
-            "tvl_usd": 2200386.71,
+            "tvl_usd": 2200529.82,
             "pct_of_solana_tvl": 0.02
           },
           {
             "category": "Launchpad",
-            "tvl_usd": 1894308.48,
+            "tvl_usd": 1925050.22,
             "pct_of_solana_tvl": 0.02
           },
           {
             "category": "CDP",
-            "tvl_usd": 1523169.05,
+            "tvl_usd": 1531143.93,
             "pct_of_solana_tvl": 0.02
           },
           {
             "category": "Options Vault",
-            "tvl_usd": 1183368.03,
+            "tvl_usd": 1194526.97,
             "pct_of_solana_tvl": 0.01
           },
           {
             "category": "Privacy",
-            "tvl_usd": 1153363.43,
+            "tvl_usd": 1165024.39,
             "pct_of_solana_tvl": 0.01
           },
           {
             "category": "Token Locker",
-            "tvl_usd": 1113187.86,
+            "tvl_usd": 1115120.9,
             "pct_of_solana_tvl": 0.01
           },
           {
             "category": "Cross Chain Bridge",
-            "tvl_usd": 959165.42,
+            "tvl_usd": 965514.01,
             "pct_of_solana_tvl": 0.01
           },
           {
             "category": "Options",
-            "tvl_usd": 785895.88,
+            "tvl_usd": 788451.69,
             "pct_of_solana_tvl": 0.01
           },
           {
             "category": "Gamified Mining",
-            "tvl_usd": 548537.57,
+            "tvl_usd": 546124.55,
             "pct_of_solana_tvl": 0.01
           },
           {
             "category": "Farm",
-            "tvl_usd": 332734.72,
+            "tvl_usd": 332302.89,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "Partially Algorithmic Stablecoin",
-            "tvl_usd": 297639.87,
+            "tvl_usd": 297396.08,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "NFT Marketplace",
-            "tvl_usd": 212245.72,
+            "tvl_usd": 214069.45,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "OTC Marketplace",
-            "tvl_usd": 199040.28,
+            "tvl_usd": 199195.5,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "NFT Lending",
-            "tvl_usd": 131460.71,
+            "tvl_usd": 136398.51,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "Interface",
-            "tvl_usd": 100668.39,
+            "tvl_usd": 103366.06,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "Yield Lottery",
-            "tvl_usd": 22713.76,
+            "tvl_usd": 22854.81,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "AI Agents",
-            "tvl_usd": 16346.85,
+            "tvl_usd": 16415.08,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "Luck Games",
-            "tvl_usd": 6360.72,
+            "tvl_usd": 6386.28,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "Exotic Options",
-            "tvl_usd": 3447.68,
+            "tvl_usd": 3469.14,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "Trading App",
-            "tvl_usd": 666.27,
+            "tvl_usd": 678.42,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "SoFi",
-            "tvl_usd": 620.64,
+            "tvl_usd": 631.13,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "Decentralized BTC",
-            "tvl_usd": 306.77,
+            "tvl_usd": 309.49,
             "pct_of_solana_tvl": 0.0
           },
           {
             "category": "Liquidity Automation",
-            "tvl_usd": 247.4,
+            "tvl_usd": 246.83,
             "pct_of_solana_tvl": 0.0
           },
           {
@@ -692,7 +692,7 @@
           },
           {
             "category": "Ponzi",
-            "tvl_usd": 10.81,
+            "tvl_usd": 11.01,
             "pct_of_solana_tvl": 0.0
           },
           {
@@ -725,10 +725,10 @@
     },
     "market": {
       "price": {
-        "price_usd": 60.66,
-        "price_change_pct_24h": -0.02,
-        "volume_24h_usd": 2457836614.4170647,
-        "market_cap_usd": 36210074403.85553
+        "price_usd": 60.83,
+        "price_change_pct_24h": 2.48,
+        "volume_24h_usd": 1459771708.347068,
+        "market_cap_usd": 36319286911.008606
       },
       "trend_7d": {
         "seven_day_series": [
@@ -761,8 +761,8 @@
             "price_usd": 59.7508
           },
           {
-            "date_unix": 1798798390,
-            "price_usd": 60.6677
+            "date_unix": 1798827030,
+            "price_usd": 60.8318
           }
         ]
       }
@@ -841,7 +841,7 @@
         "description": "All Systems Operational"
       },
       "incident_history": {
-        "days_since_last_incident": 1059.8,
+        "days_since_last_incident": 1060.13,
         "last_incident_name": "mb-020624",
         "last_incident_date_unix": 1707232164
       }
@@ -3782,7 +3782,7 @@
           },
           {
             "date_unix": 1798761600,
-            "value": 4079310859
+            "value": 4100913717
           }
         ]
       },
@@ -9458,7 +9458,7 @@
           },
           {
             "date_unix": 1795046400,
-            "value": 1911350713.1299999
+            "value": 1911351373.1299999
           },
           {
             "date_unix": 1795132800,
@@ -9626,11 +9626,11 @@
           },
           {
             "date_unix": 1798675200,
-            "value": 732696780.0600001
+            "value": 1376495948.06
           },
           {
             "date_unix": 1798761600,
-            "value": 645788866.09
+            "value": 1204250705.21
           }
         ]
       },
@@ -12490,19 +12490,19 @@
           },
           {
             "date_unix": 1797379200,
-            "value": 2320470.3400000003
+            "value": 2320470.340000001
           },
           {
             "date_unix": 1797465600,
-            "value": 2494942.4499999983
+            "value": 2494942.469999998
           },
           {
             "date_unix": 1797552000,
-            "value": 2560334.9099999988
+            "value": 2560334.8999999985
           },
           {
             "date_unix": 1797638400,
-            "value": 2071529.9700000002
+            "value": 2071529.9900000002
           },
           {
             "date_unix": 1797724800,
@@ -12514,11 +12514,11 @@
           },
           {
             "date_unix": 1797897600,
-            "value": 2451763.82
+            "value": 2451724.82
           },
           {
             "date_unix": 1797984000,
-            "value": 2543212.109999999
+            "value": 2543155.109999999
           },
           {
             "date_unix": 1798070400,
@@ -12542,29 +12542,30 @@
           },
           {
             "date_unix": 1798502400,
-            "value": 2580515.400000001
+            "value": 2613873.4
           },
           {
             "date_unix": 1798588800,
-            "value": 2494536.2099999995
+            "value": 2542839.21
           },
           {
             "date_unix": 1798675200,
-            "value": 2156399.5100000007
+            "value": 2544088.4100000006
           },
           {
             "date_unix": 1798761600,
-            "value": 2137663.2
+            "value": 2347271.4800000004
           }
         ]
       }
     },
     "outlook": {
       "rating": "Constructive",
-      "summary": "Solana's current outlook is constructive. Positive signals: the network is operational; recent slot times remain healthy. No major network-health warning is present in the latest automated snapshot.",
+      "summary": "Solana's current outlook is constructive. Positive signals: the network is operational; recent slot times remain healthy; DeFi TVL is up 0.1% over 7d. No major network-health warning is present in the latest automated snapshot.",
       "positive_signals": [
         "the network is operational",
-        "recent slot times remain healthy"
+        "recent slot times remain healthy",
+        "DeFi TVL is up 0.1% over 7d"
       ],
       "risks_to_watch": [],
       "window": "7d",
@@ -19635,6 +19636,47 @@
       },
       "supply": {
         "total_sol": 640217794.29
+      },
+      "active_wallets_sample": {
+        "unique_wallets_in_block": null
+      },
+      "daily_active_addresses": {
+        "value": null
+      }
+    },
+    {
+      "generated_at_unix": 1798827138,
+      "network_performance": {
+        "avg_tps": 2823.13,
+        "avg_slot_time_ms": 217.2
+      },
+      "validators": {
+        "delinquent_stake_pct": 0.024,
+        "active_count": 636
+      },
+      "defi": {
+        "tvl": {
+          "tvl_usd": 4100913717
+        },
+        "stablecoins": {
+          "total_stablecoin_supply_usd": 12396220012.21
+        },
+        "dex_volume": {
+          "dex_volume_24h_usd": 1376495948.06
+        },
+        "fees_and_rev": {
+          "chain_revenue_24h_usd": 2596308.0100000007
+        }
+      },
+      "market": {
+        "price": {
+          "price_usd": 60.83,
+          "market_cap_usd": 36319286911.008606,
+          "volume_24h_usd": 1459771708.347068
+        }
+      },
+      "supply": {
+        "total_sol": 640278162.11
       },
       "active_wallets_sample": {
         "unique_wallets_in_block": null
